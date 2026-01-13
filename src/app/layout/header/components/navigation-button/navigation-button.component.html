@@ -1,0 +1,24 @@
+<ta-shadow-container
+  [color]="color"
+  [delay]="delay"
+  [autoHoverAnimation]="true"
+>
+  <div class="flex items-center gap-[0.5rem] md:gap-[1rem] cursor-pointer">
+    <div
+      class="w-[3rem] md:w-[6.4375rem] aspect-square rounded-[0.75rem] md:rounded-[1.3125rem] shrink-0"
+      [ngStyle]="{
+        background: color
+      }"
+    >
+      <img
+        class="w-full h-full object-contain object-center"
+        [src]="imageUrl"
+        loading="lazy"
+        alt="image"
+      />
+    </div>
+    <p class="font-bold text-[1rem] md:text-[2rem] whitespace-nowrap">
+      <ng-content></ng-content>
+    </p>
+  </div>
+</ta-shadow-container>

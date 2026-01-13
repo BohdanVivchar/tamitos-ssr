@@ -1,0 +1,25 @@
+@keyframes carousel-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes carousel-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-carousel-left {
+  animation: carousel-left linear infinite;
+}
+
+.animate-carousel-right {
+  animation: carousel-right linear infinite;
+}

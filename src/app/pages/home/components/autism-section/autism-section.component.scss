@@ -1,0 +1,23 @@
+@import 'mixins';
+
+.mobile_image {
+  display: none;
+  position: absolute;
+  width: 6rem;
+  z-index: 12;
+  opacity: 0;
+  animation: appear 1.3s forwards;
+
+  @include mobile {
+    display: block;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

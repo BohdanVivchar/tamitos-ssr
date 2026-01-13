@@ -1,0 +1,16 @@
+export enum KeyCodes {
+    ENTER = 13,
+    ESCAPE = 27,
+    SHIFT = 16,
+    DELETE = 46,
+    CTRL = 17,
+    a = 65,
+    z = 90,
+    A = 97,
+    Z = 122,
+    TAB = 9,
+    LEFT = 37,
+    UP = 38,
+    RIGHT = 39,
+    DOWN = 40,
+}

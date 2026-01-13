@@ -1,0 +1,42 @@
+<section>
+  <div
+    class="py-[3rem] md:py-[9.0625rem] px-4 bg-[url('/assets/images/whitelist-page/join-whitelist-section/title-bg.png')] bg-center bg-cover"
+  >
+    <img
+      class="w-[100%] md:w-[81.125rem] mx-auto"
+      src="/assets/images/whitelist-page/join-whitelist-section/title.png"
+      alt=""
+    />
+  </div>
+
+  <div
+    class="rounded-[1.6rem] md:rounded-[7.5rem] bg-[#69DB7C] grid md:grid-cols-2 overflow-hidden text-white md:bg-[url('/assets/images/whitelist-page/join-whitelist-section/bunner-bg.png')] bg-cover bg-center"
+  >
+    <div class="p-[1rem] md:p-[5.5625rem] flex flex-col">
+      <p class="text-[2.5rem] md:text-[6rem] font-extrabold">
+        We’re choosing our friends
+      </p>
+      <p class="font-secondary text-[3rem] md:text-[8.1525rem] mb-[2rem]">
+        with care
+      </p>
+      <p class="md:text-[2.5rem]">
+        Tell us who you are, where to find you (X), and why you’re meant to be
+        part of our cozy little world.
+      </p>
+
+      <ta-button
+        class="text-black block w-fit mt-[2.5rem] md:mt-[5.1875rem]"
+        (click)="openWhiteListModal()"
+        >Join Whitelist</ta-button
+      >
+    </div>
+    <div>
+      <img
+        class="objecet-cover object-center w-full h-full md:hidden"
+        src="/assets/images/whitelist-page/join-whitelist-section/whitelist-image.png"
+        loading="lazy"
+        alt=""
+      />
+    </div>
+  </div>
+</section>

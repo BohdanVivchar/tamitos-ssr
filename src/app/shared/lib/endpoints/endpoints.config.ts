@@ -1,0 +1,436 @@
+const ROOT_EP_STRING = '/api/v1';
+
+export function getEndpointName(endpointPath: string): string {
+  return ROOT_EP_STRING + endpointPath;
+}
+
+export const EP_LIST = {
+  AUTH: {
+    REVOKE_TOKEN: '/auth/revoke-token',
+    CONFIRM_ACTIVATION_CODE: '/auth/confirm-activation-code',
+    ISSUE_TOKEN: '/auth/issue-token',
+    RESEND_ACTIVATION_CODE: '/auth/resend-activation-code',
+    REFRESH_TOKEN: '/auth/refresh-token',
+    REGISTER: '/auth/register',
+    RESET_PASSWORD: '/auth/reset-password',
+    SEND_RESET_PASSWORD_CODE: '/auth/send-reset-password-code',
+    USER_EXISTS: '/auth/user-exists',
+  },
+  ASSETS: {
+    COUNT: '/assets/count',
+    OBTAIN_REWARD: '/assets/obtain-reward',
+    ASSETS_ASSET: '/assets/{asset}',
+    ASSETS: '/assets',
+  },
+  INTERNAL: {
+    SET_PASSWORD: '/internal/auth/set-password',
+    CHANGE_PASSWORD: '/internal/auth/change-password',
+    USER: '/internal/user/{user}',
+  },
+  SPIN_REWARDS: {
+    MEGA_SPIN: '/mega-spin',
+    ANMT_SPIN: '/anmt-spin',
+    BUY_SPIN_CUSTODY: '/mega-spin/spins/buy',
+    BUY_SPIN_WEB3: '/mega-spin/spins/buy-metamask',
+    USE_SPIN: '/mega-spin/use',
+    USE_ANMT_SPIN: '/anmt-spin/use',
+    SPIN_HISTORY: '/mega-spin/history',
+    SPIN_REWARDS: '/mega-spin/rewards',
+  },
+  POWER_STAKING: {
+    STAKE_APY: '/token-staking/stake-apy',
+    UNSTAKE_APY: '/token-staking/unstake-apy',
+    STAKE_NO_APY: '/token-staking/stake',
+    UNSTAKE_NO_APY: '/token-staking/unstake',
+    UPGRADE_NO_APY: '/token-staking/upgrade',
+    LOCK_STATUS: '/token-staking/multiplier-countdown',
+    LEADERBOARD: '/token-staking/leaderboard',
+  },
+  ASSET_TYPES: {
+    ASSET_TYPES: '/asset-types',
+    ASSET_TYPE_ITEM: '/asset-types/{asset_type}',
+  },
+  BLOCKCHAIN_EVENT: {
+    ACHIEVMENTS: '/blockchain-event/achievements',
+    ACHIEVMENTS_SHARE: '/blockchain-event/achievements/share',
+    HOLDER_POINTS: '/blockchain-event/holder-points',
+    LEADERBOARD: '/blockchain-event/leaderboard/entries',
+    LEADERBOARD_LATEST: '/blockchain-event/leaderboard/entries/latest',
+    STAKING_CAMPAIGNS: '/blockchain-event/staking-campaigns',
+  },
+  ENUMS: {
+    SUPPORTED_CURRENCIES: '/enums/supported-currencies',
+    SUPPORTED_CONTRACTS: '/enums/supported-contracts',
+    AUTH_PROVIDERS: '/enums/auth-providers',
+    COUNTRIES: '/enums/countries',
+  },
+  USER_MANAGEMENT: {
+    ME: '/me',
+    ME_COUNTRY: '/me/country',
+    SETTINGS: '/me/settings',
+    CHECK_WALLET_CONNECTED: '/me/check-wallet-connected',
+    CHANGE_PASSWORD: '/me/change-password',
+    SET_PASSWORD: '/me/set-password',
+    REFFERED: '/me/referred',
+    CHANGE_NICKNAME: '/me/change-nickname',
+  },
+  HOT_DROPS: {
+    HOT_DROPS: '/hot-drops',
+    HOT_DROP_ITEM: '/hot-drops/{hot_drop}',
+    SOCIAL_LINKS: '/hot-drops/{hot_drop}/social-links',
+    IMAGES_PRIMARY: '/hot-drops/{hot_drop}/images/primary',
+    IMAGES_LOGO: '/hot-drops/{hot_drop}/images/logo',
+    IMAGES_LOGO_LIGHT: '/hot-drops/{hot_drop}/images/logo-light',
+    IMAGES_BANNER_BACK_LIGHT:
+      '/hot-drops/{hot_drop}/images/banner-background-image-light',
+    IMAGES_BANNER_BACK_DARK:
+      '/hot-drops/{hot_drop}/images/banner-background-image-dark',
+  },
+  DROPS: {
+    REWARD_FILTERS: '/drop/reward-filters',
+    REWARDS: '/drops/{drop}/rewards',
+    LOOT_BOX: '/drops/loot-box',
+    LOOT_BOX_OPEN: '/drops/loot-box/open',
+    LOOT_BOX_BUY: '/drops/loot-box/buy',
+    LOOT_BOX_WEB3_OPEN: '/drops/loot-box/metamask-open',
+    CRAFTING: '/drops/crafting',
+    CRAFTING_ROLL: '/drops/crafting/craft',
+    CRAFTING_ROLL_WEB3: '/drops/crafting/metamask-craft',
+    HALLOWEEN: '/drops/halloween-cc',
+    HALLOWEEN_BUY: '/drops/halloween-cc/buy',
+    ANEEMATE: '/drops/anmt-christmas',
+    ANEEMATE_BUY: '/drops/anmt-christmas/buy',
+    ANEEMATE_CHECK_GENESIS: '/drops/anmt-christmas/show-genesis-nft',
+    ANEEMATE_CHECK_HISTORY: '/drops/anmt-christmas/history',
+    ANEEMATE_BUY_CHRISTMAS: '/drops/anmt-christmas-special/buy',
+    ANEEMATE_BUY_CHRISTMAS_VALIDATE:
+      '/drops/anmt-christmas-special/validate-candies',
+  },
+  QORPO_JOBS: {
+    JOBS: '/qorpo-jobs',
+    JOB: '/qorpo-jobs/{job}',
+  },
+  CART: {
+    ITEMS: '/cart/items',
+    ITEMS_ITEM: '/cart/items/{item}',
+    CART: '/cart',
+    BUY: '/cart/buy',
+  },
+  DAILY_REWARD: {
+    DAILY_REWARD: '/lottery',
+  },
+  MINT: {
+    MINT: '/assets/mint',
+  },
+  MYSTERY_BOX: {
+    MYSTERY_BOX: '/mystery-box',
+    MINT: '/mystery-box/mint',
+    BURN: '/mystery-box/burn',
+    SPEC: '/mystery-box/spec',
+    BURN_METAMASK: '/mystery-box/metamask-burn',
+  },
+  ALPHA_BOX: {
+    BOXES: '/alpha-box',
+    MINT: '/alpha-box/mint',
+    BURN: '/alpha-box/burn',
+    SPEC: '/alpha-box/spec',
+    BUY: '/alpha-box/buy',
+    BURN_METAMASK: '/alpha-box/metamask-burn',
+  },
+  LOOT_BOX: {
+    BOXES: '/loot-box',
+    MINT: '/loot-box/mint',
+    BURN: '/loot-box/open',
+    SPEC: '/loot-box/spec',
+    BUY: '/loot-box/buy',
+    BURN_METAMASK: '/loot-box/metamask-open',
+  },
+  ANEEMATE_BOX_1: {
+    BOXES: '/aneemate-box/aneemate_stickers_vol1',
+    SPEC: '/aneemate-box/spec/aneemate_stickers_vol1',
+    BUY: '/aneemate-box/buy/aneemate_stickers_vol1',
+    BURN: '/aneemate-box/open/aneemate_stickers_vol1',
+    BURN_METAMASK: '/aneemate-box/metamask-open/aneemate_stickers_vol1',
+    CLAIM_WHITELIST: '/aneemate-whitelist/claim/aneemate_stickers_vol1',
+    ALLOWED_WHITELIST: '/aneemate-whitelist/allowed/aneemate_stickers_vol1',
+  },
+  ANEEMATE_BOX_2: {
+    BOXES: '/aneemate-box/aneemate_stickers_vol2',
+    SPEC: '/aneemate-box/spec/aneemate_stickers_vol2',
+    BUY: '/aneemate-box/buy/aneemate_stickers_vol2',
+    BURN: '/aneemate-box/open/aneemate_stickers_vol2',
+    BURN_METAMASK: '/aneemate-box/metamask-open/aneemate_stickers_vol2',
+    CLAIM_WHITELIST: '/aneemate-whitelist/claim/aneemate_stickers_vol2',
+    ALLOWED_WHITELIST: '/aneemate-whitelist/allowed/aneemate_stickers_vol2',
+    VALIDATE_WHITELIST: '/aneemate-box/validate-sticker-book',
+  },
+  ANEEMATE_GENEIS: {
+    SPEC: '/aneemate-genesis/spec',
+  },
+  EPIC_RAFFLE: {
+    BOXES: '/epic-raffle',
+    SPEC: '/epic-raffle/spec',
+    BUY: '/epic-raffle/buy',
+    BURN: '/epic-raffle/swap',
+    BURN_METAMASK: '/epic-raffle/metamask-swap',
+    MINT: '/epic-raffle/mint',
+  },
+  BATTLEPASS: {
+    BOXES: '/drops/battle-pass',
+    BUY: '/drops/battle-pass/buy',
+    BUY_METAMASK: '/drops/battle-pass/metamask-buy',
+    SWAP: '/drops/battle-pass/swap',
+  },
+  CITIZEN_ZERO: {
+    SPEC: '/citizen-zero/spec',
+    CITIZEN_PHRASE: '/citizen-phrase',
+    CITIZEN_PHRASE_LOCK: '/citizen-phrase/lock',
+    CITIZEN_PHRASE_UNLOCK: '/citizen-phrase/unlock',
+    CITIZEN_PHRASE_VALIDATE: '/citizen-phrase/validate',
+    CITIZEN_PHRASE_MINT: '/citizen-phrase/mint',
+  },
+  WALLET: {
+    WALLET: '/wallet',
+    QORPO: '/wallet/qorpo',
+    QORPO_BALANCES: '/wallet/qorpo/balances',
+    SEQ_BALANCES: '/wallet/sequence/balances',
+    WEB3_WALLETS: '/wallet/web3-wallets',
+    WEB3_BALANCES: '/wallet/web3-wallets/{id}/balances',
+    METAMASK_ASSETS: '/metamask/assets',
+    REFRESH: '/wallet/create-wallet-refresh-request',
+    WITHDRAW_ASSETS: '/wallet/withdraw/assets',
+    WITHDRAW_FUNDS: '/wallet/withdraw/funds',
+    WITHDRAW_CONFIRM: '/wallet/withdraw/confirm',
+    WITHDRAW_RESEND: '/wallet/withdraw/resend-confirmation-code',
+
+    CHECK_WALLET_CONNECTED: '/wallet/web3-wallets/check-wallet-connected',
+  },
+  OFFERS: {
+    OFFERS: '/offers',
+    OFFERS_OFFER: '/offers/{offer}',
+    BUY_ASSET_WITH_METAMASK: '/buy-asset-with-metamask',
+    PRICE_RANGE: '/offers-price-range',
+  },
+  BLOCKCHAIN_JOBS: {
+    JOBS: '/qbj/jobs',
+    REPLACE_TRANSACTION: '/qbj/replace-transaction',
+    REPLACE_TRANSACTION_GAS: '/qbj/replace-transaction-gas-price',
+    WATCH_TRANSACTION: '/qbj/watch-transaction',
+  },
+  MANIPULATIONS: {
+    WATCH_BLOCKCHAIN_TRANSACTION: '/watch-blockchain-transaction',
+  },
+  USERS: {
+    USERS: '/users',
+    USERS_USER: '/users/{user}',
+  },
+  SEARCH: {
+    USERS: '/search/users',
+  },
+  LOCKING: {
+    LOCKED: '/assets/locked',
+    LOCKED_ASSET: '/assets/locked/{locked}',
+    COUNT: '/assets/locked/count',
+    CHECK_UNTIL: '/assets/locked/check-until',
+  },
+  COLLECTION: {
+    COLLECTIONS: '/collections',
+    LATEST: '/collections/latest',
+    COLLECTION_ITEM: '/collections/{collection}',
+    COLLECTION_STATS: '/collections/{collection}/stats',
+  },
+  LEADERBOARD: {
+    LEADERBOARD_DEFAULT: '/leaderboard/default',
+    LEADERBOARD_ROULETTE_WINNER: '/leaderboard/roulette-winner',
+    LEADERBOARD_ROULETTE_WINNERS_LIST: '/leaderboard/roulette-winners',
+    LEADERBOARD_POWER: '/leaderboard/power',
+  },
+  TEAM: {
+    LEADERBOARD_TEAM: '/leaderboard/team',
+    TEAMS: '/teams',
+    TEAMS_MINE: '/teams/mine',
+    TEAM_DETAIL: '/teams/{team}',
+    JOIN: '/teams/{team}/join',
+    LEAVE: '/teams/{team}/leave',
+    MEMBERS: '/teams/{team}/members',
+    REQUESTS: '/teams/{team}/members/requests',
+    PASS_OWNERSHIP: '/teams/{team}/members/pass-ownership',
+    APPROVE: '/teams/{team}/members/{member}/approve',
+    MEMBERS_MEMBER: '/teams/{team}/members/{member}',
+  },
+  VOTING: {
+    POLLS: '/polls',
+    UPLOAD_IMAGE: '/polls/{id}/upload-image',
+  },
+  ASSET_VERIFICATION: {
+    VERIFICATION_REQUESTS: '/assets/verification-requests',
+    VERIFICATION_REQUEST: '/assets/verification-requests',
+  },
+  GAMES: {
+    GAMES: '/games',
+    VIDEO_GALLERY: '/games/{game}/video-gallery',
+    DELETE_VIDEO_GALLERY: '/games/{game}/video-gallery/{media_object}',
+    MISSIONS: '/gaming/missions/{game}',
+    MISSION_CLAIM: '/gaming/missions/{game}/claim',
+    GAME_SCORE: '/gaming/game-score',
+  },
+  TWITTER_AUTH: {
+    AUTHORIZE: '/twitter/authorize',
+  },
+  DISCORD_AUTH: {
+    AUTHORIZE: '/discord/authorize',
+  },
+  TWITCH_AUTH: {
+    AUTHORIZE: '/twitch/authorize',
+  },
+  UE_AUTH: {
+    AUTHORIZE: '/ueauth/authorize',
+  },
+  ROLL_THE_DICE: {
+    BOXES: '/roll-the-dice',
+    ROLL: '/roll-the-dice',
+    SPEC: '/roll-the-dice/spec',
+    BURN_METAMASK: '/roll-the-dice/metamask',
+  },
+  GAME_ITEMS: {
+    GAME_ITEMS: '/gaming/game-items',
+    GAME_ITEMS_ITEM: '/gaming/game-items/{game_item_id}',
+    COUNT: '/gaming/game-items/count',
+    MERGE: '/gaming/game-items/merge',
+  },
+  REWARDS: {
+    REWARDS: '/assets/rewards',
+    REWARDS_REWARD: '/assets/rewards/{reward}',
+  },
+  BLOCKCHAIN: {
+    GAS_FEES_CHAIN: '/public-blockchain-data/gas-fees/{chain}',
+    QORPO_TOTAL_SUPPLY: '/public-blockchain-data/total-supply-qorpo-token',
+    QORPO_CIRCULATING_SUPPLY:
+      '/public-blockchain-data/circulating-supply-qorpo-token',
+  },
+  QORPO_POINTS: {
+    POINTS: '/qorpo-points',
+    BALANCES: '/qorpo-points/balances',
+    LEADERBOARD: '/qorpo-points/leaderboard',
+    LEADERBOARD_SNAPSHOT: '/qorpo-points/leaderboard/snapshot',
+    PROGRESS: '/qorpo-points/gaming-progress',
+    CONNECT_WEB3: '/qorpo-points/connect-web3',
+    CLAIM: '/qorpo-points/claim-reward',
+    SPEC: '/qorpo-points/claim-status',
+    CURRENT_STATUS: '/qorpo-points/current-status',
+  },
+  SOCIAL_ACCOUNTS: {
+    CONNECT: '/social-accounts',
+  },
+  ZEALY: {
+    LEADERBOARD: '/rewards/zealy/leaderboard',
+    XP: '/rewards/zealy/xp',
+  },
+  EPIC_RAFFLE_WINNERS: {
+    RAFFLES: '/raffles',
+    WINNERS: '/raffle-winners',
+  },
+  PUBLIC_SALE: {
+    CLAIM: '/public-sale/claim',
+    ELIGIBILITY: '/public-sale/eligibility',
+    LINK: '/public-sale/link',
+  },
+  HOT_WALLET: {
+    ADDRESS: '/hot-wallet-address',
+  },
+  PRICE_LIST: {
+    USDT_PRICE_LIST: '/usdt-price-list',
+  },
+  SYSTEM: {
+    WEB3_SIGN_MESSAGE: '/metamask-sign-message',
+  },
+  QORPO_POWER: {
+    RANKS: '/qorpo-power/spec',
+    STATS: '/qorpo-power',
+    CURRENT_POWER: '/qorpo-power/current-power',
+    TIERS: '/power/qorpo/tiers',
+  },
+  POWER: {
+    POWER: '/power',
+    POWER_QORPO: '/power/qorpo',
+    POWER_QORPO_TIERS: '/power/qorpo/tiers',
+  },
+  GAME_POWER: {
+    RANKS: '/qorpo-power/game-power/spec',
+    STATS: '/qorpo-power/game-power',
+  },
+  NFT_POWER: {
+    RANKS: '/qorpo-power/nft-power/spec',
+    STATS: '/qorpo-power/nft-power',
+  },
+  BALANCES: {
+    GAME_CURRENCIES: '/balances/game-currencies',
+    INGAME_BALANCE_SUMARY: '/balance-summary/game-currencies',
+    BALANCE_SUMARY: '/balance-summary',
+    USER_BALANCE: '/balances',
+  },
+  CT_SWAP: {
+    ASSETS: '/cyber-trade/assets',
+    MM_ASSETS: '/cyber-trade/metamask-assets',
+    SWAP: '/cyber-trade/swap',
+  },
+  TOKEN_BRIDGE: {
+    BRIDGE: '/token-bridge',
+    FEE: '/token-bridge/fee',
+  },
+  WEB3_WALLETS: {
+    WALLETS: '/web3-wallets',
+  },
+  GAME_INVENTORY: {
+    GAME_INVENTORY: '/game-inventory',
+  },
+  LOYALTY: {
+    LOYALTY: '/loyalty',
+    LEADERBOARD: '/loyalty/leaderboard',
+    LEADERBOARD_DETAILED: '/loyalty/leaderboard/detailed',
+    LEADERBOARD_INTERNAL: '/loyalty/leaderboard/internal',
+    STATUS: '/loyalty/status',
+    REWARDS: '/loyalty/rewards',
+    HISTORY: '/loyalty/history',
+    TIERS: '/loyalty/leaderboard-tiers',
+    REWARD_FOR_ACTION: '/loyalty/reward-for-action',
+    OVERVIEW: {
+      ECOSYSTEM: '/loyalty/overview/ecosystem',
+      NFTS: '/loyalty/overview/nfts/{type}',
+      GAMIN_MISSIONS_GAME: '/loyalty/overview/gaming-missions/{game}',
+    },
+  },
+  STATS: {
+    STATS: '/stats',
+    GRAPHS: '/stats/graph',
+  },
+  SEQUENCE: {
+    WALLETS: '/sequence-wallets',
+  },
+  CMS: {
+    DASHBOARD_MENU: '/menus/qorpo-world-main-menu',
+    BLOGS: '/blog-posts',
+    BLOG: '/blog-posts/{slug}',
+    CATEGORIES: '/blog-categories',
+  },
+
+  GAME_OVERVIEW: {
+    GAME_OVERVIEW: '/pages/{id}',
+  },
+  WHITELIST: {
+    APPLY: '/campaigns-whitelist/anmt/apply',
+    CHECK: '/campaigns-whitelist/anmt/check',
+  },
+  CAMPAIGN: {
+    PRODUCTS: '/menus/qorpo-world-campaigns-product-filter',
+    CAMPAIGNS: '/campaigns',
+    CAMPAIGN: '/campaigns/{campaign}',
+  },
+  PROMO_CODES: {
+    PROMO_CODES: '/promocodes',
+  },
+  SOLANA_WALLETS: {
+    SOLANA_WALLETS: '/solana-wallets',
+    SOLANA_WALLET: '/solana-wallets/{wallet}',
+  },
+};

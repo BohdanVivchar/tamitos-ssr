@@ -1,0 +1,50 @@
+<section
+  class="md:rounded-[7.5rem] bg-[#9DD9BF] p-4 md:p-[6.25rem] text-[#254D2B] grid md:grid-cols-[1fr_1fr] gap-6 relative !min-h-fit"
+>
+  <div class="flex flex-col md:gap-[4rem] md:flex-1 gap-[2rem] w-full">
+    <p
+      class="font-secondary text-[2rem] md:text-[3.65rem] rotate-[-4deg] leading-none"
+    >
+      {{ 'HOME.ABOUT_TAMITOS_SECTION_TITLE' | translate }}
+    </p>
+    <p
+      class="text-white text-[2.5rem] md:text-[13.3438rem] font-extrabold leading-[0.8]"
+    >
+      {{ 'HOME.ABOUT_TAMITOS' | translate }}
+    </p>
+
+    <p class="description">
+      {{ 'HOME.ABOUT_TAMITOS_TEXT' | translate }}
+    </p>
+
+    <ta-button class="w-fit" routerLink="/meet-the-tamitos">
+      {{ 'HOME.MEET_TAMITOS_BUTTON' | translate }}
+    </ta-button>
+
+    <!-- <p class="description">
+      Tamitos is a symbol of awareness, patience, and the colorful chaos of
+      neurodiversity. From games to stories to plush toys  this is our way of
+      giving the world a hug through the eyes of Tami.
+    </p> -->
+  </div>
+  <div class="">
+    <img
+      class="md:block hidden w-full h-auto"
+      src="/assets/images/about/decor.png"
+      loading="lazy"
+      alt="Tami"
+    />
+    <img
+      class="w-full md:hidden block"
+      src="/assets/images/about/decor.png"
+      loading="lazy"
+      alt="Tami"
+    />
+    <img
+      class="w-[20.875rem] shrink-0 mx-auto"
+      src="/assets/images/about/tags.svg"
+      loading="lazy"
+      alt="tags"
+    />
+  </div>
+</section>

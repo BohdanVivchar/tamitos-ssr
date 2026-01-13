@@ -1,0 +1,221 @@
+<section class="pt-[calc(var(--header-height))]">
+  <h1 class="px-[1rem] text-[2rem] text-center">{{ 'TAMITOS.SUB_TITLE' | translate }}...</h1>
+  <p class="text-[5rem] md:text-[11.375rem] text-center font-semibold">
+    {{ 'TAMITOS.TITLE' | translate }}
+  </p>
+  <img
+    class="w-[80%] md:w-[50.125rem] mx-auto md:mt-[-2rem]"
+    src="/assets/images/meet-the-tamitos/hero/Tamitos.svg"
+    alt=""
+  />
+
+  <swiper-container
+    class="h-full"
+    slides-per-view="auto"
+    loop="true"
+    free-mode="true"
+    free-mode-momentum="true"
+  >
+    @for (card of cards; track card; let i = $index) {
+      <swiper-slide class="w-[85%] md:w-[31.8125rem] pt-[2rem] relative">
+        <div
+          class="hover:translate-x-[-1rem] hover:translate-y-[-1rem] w-[85%] md:w-[31.8125rem] rounded-[1.6rem] md:rounded-[3.5rem] p-[1rem] md:p-[2.5rem] h-[37.5625rem] flex flex-col cursor-pointer relative z-[2] transition duration-200"
+          [ngStyle]="{ backgroundColor: card.background }"
+          (click)="openDetails(card.name)"
+        >
+          <div class="flex items-center justify-between">
+            <p
+              class="text-white text-[2.5rem] md:text-[3rem] font-extrabold max-w-[50%] leading-[0.78]"
+            >
+              {{ card.name | translate }}
+            </p>
+            <p class="font-extrabold text-[3rem] md:text-[5.75rem] outlined-text">0{{ i + 1 }}</p>
+          </div>
+
+          <img class="w-[85%] md:w-[18.9375rem] mx-auto" [src]="card.images.default" alt="image" />
+
+          <div class="mt-auto">
+            <p class="md:text-[1.25rem] text-white line-clamp-3">
+              {{ card.description | translate }}
+            </p>
+
+            <img
+              src="/assets/images/whitelist-page/hero/tags.svg"
+              loading="lazy"
+              alt="tags"
+              class="w-[20.875rem] mt-[1.15rem]"
+            />
+          </div>
+        </div>
+
+        <div
+          class="absolute left-0 bottom-0 w-full h-[calc(100%-2rem)] bg-black rounded-[1.6rem] md:rounded-[3.5rem]"
+        ></div>
+      </swiper-slide>
+    }
+  </swiper-container>
+
+  <!-- <div
+    class="md:min-h-screen h-fit rounded-[1.6rem] md:rounded-[7.5rem] py-8 px-4 md:px-[3.875rem] md:py-[5.3125rem] relative flex flex-col md:flex-row gap-[1.875rem] md:gap-[6.1063rem] w-full md:w-auto btn_bright"
+    [ngStyle]="{
+      backgroundColor: selectedTamitos().background
+    }"
+  >
+    <div
+      class="md:h-full flex md:flex-col gap-[0.9094rem] md:min-w-[16rem] w-auto overflow-x-auto md:overflow-x-hidden shrink-0 pb-[1rem] md:pb-[1rem] relative z-[2] overflow-hidden"
+    >
+      @for(tamitos of data; track tamitos.name; let index = $index){
+      <div
+        class="w-fit group h-[5.0625rem] group cursor-pointer relative"
+        (click)="setTamitos(tamitos)"
+      >
+        <div
+          class="bg-white rounded-[1.55rem] relative z-[1] h-[5.0625rem] aspect-square md:aspect-auto grid grid-cols-[minmax(0,5.0625rem)_minmax(0,0fr)] md:group-hover:grid-cols-[minmax(0,5.0625rem)_minmax(0,1fr)] overflow-hidden transition-all duration-150"
+        >
+          <img
+            class="object-cover object-center w-[5.0625rem] aspect-square shrink-0"
+            [src]="tamitos.images.default"
+            alt=""
+          />
+
+          <div
+            class="pl-[0.5rem] pr-[1rem] w-fit flex items-center justify-center overflow-hidden"
+          >
+            <p class="text-[1.7337rem] font-bold truncate">
+              {{ tamitos.name | translate }}
+            </p>
+          </div>
+        </div>
+        <div
+          class="absolute top-[0.5rem] left-[0.5rem] w-full group-hover:bg-[#A089E3] bg-[#3E3558] rounded-[1.55rem] h-full transition"
+        ></div>
+      </div>
+
+      }
+    </div>
+
+    <div class="flex-1 flex flex-col relative z-[2]">
+      <div
+        class="flex flex-col-reverse md:flex-row items-center gap-[1.875rem] md:gap-[6.1063rem] flex-1"
+      >
+        <div class="shrink-0 w-full md:w-[43.25rem] aspect-square">
+          <img
+            class="w-full h-full object-cover object-center"
+            [src]="tamitosImgage()"
+            alt=""
+          />
+        </div>
+        <div
+          class="md:space-y-[3.1875rem] md:block flex flex-col gap-[1.575rem]"
+        >
+          <ul class="md:flex gap-[0.9375rem] hidden">
+            @for(state of states(); track state.state; let i = $index){
+            <li
+              class="w-[15%] cursor-pointer mx-auto md:mr-auto md:w-[6.1625rem] aspect-square shrink-0 rounded-[1.225rem] border-[0.25rem] overflow-hidden"
+              [ngClass]="{
+                'md:p-4 p-2': state.state
+              }"
+              [ngStyle]="{
+                borderColor: state.active ? 'white' : '#FFFFFF26',
+                backgroundColor: '#B197FC'
+              }"
+              (click)="setState(i)"
+            >
+              <img
+                class="w-full h-full object-contain object-center"
+                [src]="state.image"
+                loading="lazy"
+                alt="icon"
+              />
+            </li>
+            }
+          </ul>
+          <p class="text-[2rem] md:text-[6.875rem] font-extrabold text-white">
+            {{ selectedTamitos().name | translate }}
+          </p>
+          <p class="text-[0.95rem] md:text-[1.5rem] text-white">
+            {{ selectedTamitos().description | translate }}
+          </p>
+
+          <div
+            class="flex p-[2rem] pr-[4rem] rounded-[2rem] bg-[#FFFFFF33] justify-between w-full md:w-[90%]"
+          >
+            <div>
+              <p class="text-[0.75rem] md:text-[1.25rem] text-white/60 mb-2">
+                {{ 'TAMITOS.REPRESENTS' | translate }}
+              </p>
+              <p class="text-[1rem] md:text-[1.5rem] text-white">
+                {{ selectedTamitos().reperesents | translate }}
+              </p>
+            </div>
+            <div class="w-[0.0625rem] bg-white/60 shrink-0"></div>
+            <div>
+              <p class="text-[0.75rem] md:text-[1.25rem] text-white/60 mb-2">
+                {{ 'TAMITOS.SPECIAL_ABILITY' | translate }}
+              </p>
+              <p class="text-[1rem] md:text-[1.5rem] text-white">
+                {{ selectedTamitos().special_ability | translate }}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <ul
+          class="flex gap-[0.5rem] md:gap-[0.9375rem] md:hidden mb-[1.875rem]"
+        >
+          @for(state of states(); track state.state; let i = $index){
+          <li
+            class="w-[16%] mx-auto md:mr-auto md:w-[6.1625rem] aspect-square shrink-0 rounded-[1.225rem] border-[0.25rem] overflow-hidden"
+            [ngClass]="{
+              'md:p-4 p-2': state.state
+            }"
+            [ngStyle]="{
+              borderColor: state.active ? 'white' : '#FFFFFF26',
+              backgroundColor: '#B197FC'
+            }"
+            (click)="setState(i)"
+          >
+            <img
+              class="w-full h-full object-contain object-center"
+              [src]="state.image"
+              loading="lazy"
+              alt="icon"
+            />
+          </li>
+          }
+        </ul>
+        <ul class="flex items-center gap-[0.625rem] mx-auto md:ml-[14%]">
+          <li class="md:mr-[2rem]">
+            <button
+              class="w-[3rem] md:w-[4.4375rem] aspect-square rounded-full bg-white/20 flex items-center justify-center"
+              (click)="prevState()"
+            >
+              <span class="material-symbols-rounded text-[2.5rem] text-white">
+                arrow_left_alt
+              </span>
+            </button>
+          </li>
+          @for(item of [1,2,3,4,5]; track $index; let index = $index){
+          <li
+            class="w-[5.5rem] h-[0.675rem] rounded-[2.8912rem]"
+            [ngStyle]="{
+              backgroundColor: tamitosState() >= index ? 'white' : '#FFFFFF66'
+            }"
+          ></li>
+          }
+          <li class="md:ml-[2rem]">
+            <button
+              class="w-[3rem] md:w-[4.4375rem] aspect-square rounded-full bg-white/20 flex items-center justify-center"
+              (click)="nextState()"
+            >
+              <span class="material-symbols-rounded text-[2.5rem] text-white">
+                arrow_right_alt
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div> -->
+</section>

@@ -1,0 +1,35 @@
+<section
+  #trigger
+  class="md:rounded-[7.5rem] bg-[#B197FC] bg-[url('/assets/images/token/token-bg.png')] gap-4 md:gap-0 bg-center bg-cover grid md:grid-cols-2 px-[1rem] py-[2rem] md:px-[6.625rem] md:py-[6.625rem] text-white"
+>
+  <div class="flex flex-col justify-center">
+    <div class="mb-6 md:mb-[5.9375rem] relative">
+      <p class="text-[4rem] md:text-[10.4688rem] font-extrabold">
+        {{ 'TOKEN.WHAT_IS_TAMI' | translate }}
+      </p>
+      <p
+        class="font-secondary text-[4rem] md:text-[10.4775rem] block translate-y-[-10%]"
+      >
+        Tami<span class="font-primary font-extrabold">?</span>
+      </p>
+
+      <img
+        class="absolute top-0 left-4 translate-y-[-75%] rotate-12 w-[15.75rem] hidden md:block"
+        src="/assets/images/token/token.png"
+        alt=""
+      />
+    </div>
+
+    <p class="text-[1.25rem] md:text-[2.5rem] leading-[1.4] max-w-[43.375rem]">
+      {{ 'TOKEN.WHAT_IS_TAMI_DESC' | translate }}
+    </p>
+  </div>
+
+  <div class="backdrop_shadow">
+    <img
+      class="w-full h-full object-contain object-center"
+      src="/assets/images/token/token-group.png"
+      alt=""
+    />
+  </div>
+</section>

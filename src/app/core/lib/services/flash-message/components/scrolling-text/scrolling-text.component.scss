@@ -1,0 +1,36 @@
+.scrolling-text-container {
+  width: 100%; /* Adjust the width as needed */
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+.text_container {
+  width: fit-content;
+  &.full_width {
+    width: 100%;
+  }
+}
+.scrolling-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: transform 0.3s ease-in-out;
+
+  &.scrolling {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    animation: scroll-text 10s linear infinite;
+    text-overflow: clip;
+    width: fit-content;
+  }
+
+  @keyframes scroll-text {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+}

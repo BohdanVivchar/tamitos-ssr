@@ -1,0 +1,91 @@
+<section class="pt-8 md:pt-[10.3125rem] min-h-auto">
+  <p
+    class="text-[3rem] md:text-[7.5rem] font-extrabold text-center uppercase text-[#3E3558]"
+  >
+    what <span class="font-secondary">future tamit0s</span> <br />
+    are saying...
+  </p>
+
+  <div class="space-y-3 md:space-y-[1.25rem]">
+    <swiper-container
+      slides-per-view="auto"
+      loop="true"
+      free-mode="true"
+      free-mode-momentum="true"
+      speed="8000"
+      autoplay-delay="0"
+      centered-slides="false"
+      space-between="12"
+    >
+      @for(card of cards; track $index) {
+      <swiper-slide
+        class="w-[85%] md:w-[31.8125rem] rounded-[1rem] p-4 md:p-[1.7312rem] text-white md:h-[22.5rem] h-[16rem] flex flex-col justify-between"
+        [ngStyle]="{ backgroundColor: card.color }"
+      >
+        <div class="flex items-center gap-4">
+          <div class="w-[5.1875rem] aspect-square shrink-0">
+            <img
+              class="w-full h-full object-cover object-center"
+              [src]="card.image"
+              alt="image"
+            />
+          </div>
+          <div>
+            <p
+              class="text-white text-[1.25rem] md:text-[1.7312rem] font-extrabold"
+            >
+              {{ card.name }}
+            </p>
+            <p class="md:text-[1.375rem] font-semibold">@{{ card.tag }}</p>
+          </div>
+        </div>
+
+        <p class="text-[1.25rem] md:text-[2.25rem] text-white font-black">
+          {{ card.description }}
+        </p>
+      </swiper-slide>
+      }
+    </swiper-container>
+
+    <swiper-container
+      slides-per-view="auto"
+      loop="true"
+      free-mode="true"
+      free-mode-momentum="true"
+      speed="8000"
+      autoplay-delay="0"
+      centered-slides="false"
+      space-between="12"
+      autoplay-reverse-direction="true"
+    >
+      @for(card of reversedCards; track $index) {
+      <swiper-slide
+        class="w-[85%] md:w-[31.8125rem] rounded-[1rem] p-4 md:p-[1.7312rem] text-white md:h-[22.5rem] h-[16rem] flex flex-col justify-between"
+        [ngStyle]="{ backgroundColor: card.color }"
+      >
+        <div class="flex items-center gap-4">
+          <div class="w-[5.1875rem] aspect-square shrink-0">
+            <img
+              class="w-full h-full object-cover object-center"
+              [src]="card.image"
+              alt="image"
+            />
+          </div>
+          <div>
+            <p
+              class="text-white text-[1.25rem] md:text-[1.7312rem] font-extrabold"
+            >
+              {{ card.name }}
+            </p>
+            <p class="md:text-[1.375rem] font-semibold">@{{ card.tag }}</p>
+          </div>
+        </div>
+
+        <p class="text-[1.25rem] md:text-[2.25rem] text-white font-black">
+          {{ card.description }}
+        </p>
+      </swiper-slide>
+      }
+    </swiper-container>
+  </div>
+</section>

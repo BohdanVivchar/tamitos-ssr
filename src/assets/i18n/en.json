@@ -1,0 +1,214 @@
+{
+  "HOME": {
+    "TITLE_1": "Built Different.",
+    "TITLE_2": "Just like",
+    "TITLE_3": "us.",
+    "HERO_CARD_1_TITLE": "IP born from real stories",
+    "HERO_CARD_2_TITLE": "powered by creativity",
+    "HERO_CARD_3_TITLE": "& Inclusivity, plus a little chaos",
+    "CHARITY_BOX_TITLE": "Total Raised by Tamitos",
+    "CHARITY": "Charity",
+    "ABOUT_TAMITOS_SECTION_TITLE": "Tamitos  More Than Just a Character. A Movement.",
+    "ABOUT_TAMITOS": "About Tamitos",
+    "ABOUT_TAMITOS_TEXT": "It all started with a sketch and five beautiful, challenging, eye-opening years of raising our autistic daughter, Tamia. That’s how Tamitos was born. Yes, the name is inspired by her, but it’s more than just a name. Tamitos represents every child who sees the world differently. Every parent learning to listen in new ways. Every moment of joy that doesn’t need words.Tamitos is a symbol of awareness, patience, and the colorful chaos of neurodiversity. From games to stories to plush toys  this is our way of giving the world a hug through the eyes of Tami.",
+    "REAL_INSPIRATION": "Inspired by real story",
+    "REAL_INSPIRATION_TEXT": "Based on our founder’s daughters, this world is built to reflect understanding and empathy, with style.",
+    "AWARENESS_TITLE": "Autism. Awareness",
+    "AWARENESS_TEXT": "TAMITOS was built for Tamia. But it’s made for every child who just needs to feel safe, soft, and seen. This is not a drop. This is a legacy.",
+    "REPRESENTATION_MATTERS": "Representation matters",
+    "FEATURES_TITLE": "Features",
+    "FEATURE_1_TITLE": "Characters with sensory traits",
+    "FEATURE_1_TEXT": "Every Tamito is designed with unique sensory traits from a love of soft textures to sound sensitivity helping kids feel seen and celebrated for who they are.",
+    "FEATURE_2_TITLE": "Playful stories with real struggles",
+    "FEATURE_2_TEXT": "Fun, chaotic, and heartfelt tales that reflect real challenges neurodivergent kids face told with humor, empathy, and zero preachiness.",
+    "FEATURE_3_TITLE": "Educational content made fun",
+    "FEATURE_3_TEXT": "Learning that doesn’t feel like school. Through memes, visuals, and playful language, we make understanding neurodiversity accessible and enjoyable for everyone.",
+    "ECOSYSTEM_TITLE": "Tamitos",
+    "ECOSYSTEM_SUBTITLE": "Ecosystem",
+    "COMING_SOON": "Coming soon",
+    "JOIN_NOW": "Join now",
+    "JOIN_NOW2": "Join now",
+    "JOIN_GIPHY": "J0in the giphy",
+    "CHECK_MEDIA": "check the media",
+    "CHECK_COMMUNITY": "check the community",
+    "JOIN_CHARITY": "J0in the Charity",
+    "DO_GOOD": "Do good.",
+    "MEET_TAMITOS_BUTTON": "Meet Tamitos",
+    "JOIN_THE_MOVEMENT": "Join the movement",
+    "NAME": "Name",
+    "EMAIL": "Email address",
+    "NOTIFY_ME": "Notify me!",
+    "GET_FRIENDLY": "Get friendly",
+    "NOTIFICATION": "notifications",
+    "CHAT_WITH_US": "Chat with us on",
+    "AUSTIN_AWARENESS": "Autism awareness",
+    "PRODUCTS": {
+      "CARD_1_TITLE": "Tamitos <span class=\"font-secondary font-normal\">Plushies</span>",
+      "CARD_2_TITLE": "Sensory-friendly <span class=\"font-secondary font-normal\">Merch</span>",
+      "CARD_3_TITLE": "<span class=\"font-secondary font-normal\">Collectible</span> Drops",
+      "CARD_4_TITLE": "<span class=\"font-secondary font-normal\">Tamitos</span> Book"
+    },
+    "WHAT_WE_CREATE": "What we create",
+    "CREATE_LIST": {
+      "01": "Premium narrative game",
+      "02": "Animated Series",
+      "03": "Children’s Books",
+      "04": "Physical Toys and Collectibles",
+      "05": "Educational Tools",
+      "06": "Board Game Adaptation",
+      "07": "Mobile Spin-off Games",
+      "08": "Therapeutic Kits for Kids",
+      "09": "Themed Apparel Collections",
+      "10": "Limited Edition Collectibles",
+      "11": "Augmented Reality (AR) Experiences",
+      "12": "Creative Licensing"
+    }
+  },
+  "TAMITOS": {
+    "SUB_TITLE": "Tamitos are looking for new friends",
+    "TITLE": "Meet the",
+    "REPRESENTS": "Represents",
+    "SPECIAL_ABILITY": "Special ability",
+
+    "LONELINESS": "Loneliness",
+    "LONELINESS_DESCRIPTION": "Sometimes, even in a world full of sound, he hears only silence. A quiet soul who hides behind a soft smile. He doesn’t speak much, but every step he takes tells a story of waiting waiting to be seen.",
+    "LONELINESS_REPRESENTS": "Lonely people",
+    "LONELINESS_SPECIAL_ABILITY": "Power of Silent Bonds",
+
+    "NOISE": "Noise",
+    "NOISE_DESCRIPTION": "For Tamito, sounds can feel bigger than life. What’s just everyday background noise for others can be overwhelming for him — a passing truck, a ticking clock, too many voices at once. Sometimes, the ordinary world is simply too loud. When that happens, Tamito retreats into his own safe space, finding the quiet that helps him breathe again. In that silence, he can recharge, think clearly, and feel safe.",
+    "NOISE_REPRESENTS": "Overstimulation",
+    "NOISE_SPECIAL_ABILITY": " Power of Silence Shield",
+
+    "TALENTED": "Talented",
+    "TALENTED_DESCRIPTION": "Tamito carries a gift deep inside — something unique, something extraordinary. It’s not always easy for him to explain it with words, and sometimes people don’t see it right away. But his talent is there, quietly growing, waiting for the right moment to shine. When that moment comes, the world will understand just how special he truly is. Tamito Talented is a reminder that brilliance doesn’t always shout — sometimes, it whispers until it’s ready to amaze.",
+    "TALENTED_REPRESENTS": "Hidden Talent",
+    "TALENTED_SPECIAL_ABILITY": "Power of Hidden Spark",
+
+    "APATHY": "Apathy",
+    "APATHY_DESCRIPTION": "Tamito Apathy lives inside a quiet bubble, where the outside world feels far away. His face rarely changes — no big smiles, no tears — just a calm stillness that others sometimes mistake for not caring. But inside his bubble, there’s a whole universe only he can see. He walks through his days gently, without rushing, letting the world pass by like clouds in the sky. Loud voices, bright lights, or too many feelings at once can make him retreat even deeper, where it’s safe and quiet. One day, when he’s ready, he might invite you in.",
+    "APATHY_REPRESENTS": "Emotional Distance",
+    "APATHY_SPECIAL_ABILITY": "Power of Calm Bubble",
+
+    "SLEEPLESS": "Sleepless",
+    "SLEEPLESS_DESCRIPTION": "When the world drifts into dreams, Tamito Sleepless is still wide awake. He listens to the hum of the night, the ticking clock, and the quiet rustle of blankets - his mind full of colors, ideas, and tiny adventures waiting to be explored. While others sleep, he builds invisible castles, plans new journeys for the Tamitos, and makes friends with the stars. By morning, his heart is tired but full - because every sleepless night holds its own kind of magic.",
+    "SLEEPLESS_REPRESENTS": "Sleep disorder",
+    "SLEEPLESS_SPECIAL_ABILITY": "Power of Star Dreams",
+
+    "OVERWHELM": "Overwhelm",
+    "OVERWHELM_DESCRIPTION": "Sometimes the world comes at Tamito all at once — the sounds too loud, the lights too bright, the movement too fast. It’s like every feeling and thought rushes in together, tangled into a storm he can’t untangle. That’s when the meltdown comes — not from anger, but from too much of everything, all at the same time. In those moments, Tamito needs to find his safe place — a quiet corner, a gentle texture, or the rhythm of something familiar. Slowly, the storm inside him calms, and he can breathe again.",
+    "OVERWHELM_REPRESENTS": "Overwhelm",
+    "OVERWHELM_SPECIAL_ABILITY": "Power of Storm Release",
+
+    "SENSORI": "Sensori",
+    "SENSORI_DESCRIPTION": "Tamito Sensori experiences the world in high-definition. Every color is brighter, every sound sharper, every texture more alive. He notices details that others pass by — the sparkle of light on water, the softness of fabric, the faintest shift in the air. This gift makes the world magical, but also tiring. Too many sensations at once can overwhelm him, so Tamito must find balance — when to open himself fully, and when to step back into calm.",
+    "SENSORI_REPRESENTS": "Hypersensitivity",
+    "SENSORI_SPECIAL_ABILITY": "Power of Hyper Senses",
+
+    "FOCUS": "Focus",
+    "FOCUS_DESCRIPTION": "Tamito Focus often drifts away when people talk to him — not because he doesn’t care, but because words feel like they’re floating past, hard to catch. The noise of the world pulls his attention in many directions, yet when something truly captures him, the rest of the world disappears. He can spend hours tracing a leaf’s pattern or watching light bend through a bubble. His gift is finding magic in what others overlook.",
+    "FOCUS_REPRESENTS": "Hyperfocus",
+    "FOCUS_SPECIAL_ABILITY": "Power of Time Freeze",
+
+    "ADHD": "ADHD",
+    "ADHD_DESCRIPTION": "Tamito ADHD is like an endless spark — always in motion, inside and out. He runs, jumps, tries ten things at once, or sits quietly while his mind bursts with fireworks of thoughts. The world can feel like a whirlwind, pulling him in every direction, yet also filling him with energy and ideas. He shifts quickly between distractions, or dives so deeply into many things that time disappears. It’s constant motion — sometimes messy, but often magical.",
+    "ADHD_REPRESENTS": "ADHD",
+    "ADHD_SPECIAL_ABILITY": "Power of Spark Burst",
+
+    "EMPATHY_MAP": "Empathy map",
+    "MAP_TITLE": "Tamitos holders around the world",
+
+    "COUNTRIES": "Countries",
+    "COUNTRIES_DESC": "are part of the tamitos fam",
+
+    "HOLDERS": "Holders",
+    "HOLDERS_DESC": "creative souls repping the Tamitos spirit",
+
+    "DIGITAL_WALLETS": "Digital wallets",
+    "DIGITAL_WALLETS_DESC": "connected to the Tamitos universe",
+
+    "HOW_TO_GROW_TAMITO": "How to Grow Your own Tamitos",
+
+    "PLANT_YOUR_UNIQUE_STORY": "Plant your unique story",
+    "PLANT_YOUR_UNIQUE_STORY_DESC": "Tell us who you are, drop your X handle, and share why you'd love to be part of our garden. We're listening",
+
+    "GET_PICKED_BY_COMMUNITY": "Get picked by community",
+    "GET_PICKED_BY_COMMUNITY_DESC": "If your entry blooms, you'll get access to mint a Tamito of your very own. Soft magic unlocked!",
+
+    "MINT_FOR_YOU_A_GIFT": "Mint for you a gift a glow",
+    "MINT_FOR_YOU_A_GIFT_DESC": "Keep your Tamito close, or send one to the foundation wallet as a gift. These special NFTs will rest safely and later support the community – but only when the timing feels right."
+  },
+  "BOOK": {
+    "HERO_SECTION_TITLE": "An emotional story-driven IP about sisterhood, autism, and magical transformation",
+    "TALE_OF_UNDERSTANDING": "Tale of understanding ",
+    "BUY_NOW": "Book your book now!",
+    "THE_CORE": "The Core",
+    "STORY": "Story",
+    "CORE_STORY_TEXT": "Ela feels left out when Lumi reacts differently to sounds, touch, and crowds. Lumi, overwhelmed by sensory overload, struggles in a chaotic world. A magical event transports them to Miracle World an emotional realm where everything responds to feelings where they journey together toward understanding and empathy.",
+    "MAIN_CHARACTERS": "Main Characters",
+    "CREATIVE": "Creative",
+    "CURIOUS": "Curious",
+    "ELA_DESC": "is bold and full of life. She loves deeply, cares fiercely, and speaks her mind. A fearless spark in every storm.",
+    "LUMI_DESC": "is wild and gentle. A heart wide open, untamed by rules. Vulnerable, brave, and beautifully different.",
+    "WILD": "Wild",
+    "UNIQUE": "Unique",
+    "HOW_WE_MADE_THE_BOOK": "How we made the book",
+    "ILLUSTRATIONS": "Illustrations",
+    "QA_TITLE": "Most Common Questions",
+    "QA_1_QUESTION": "Why Tale of Understanding?",
+    "QA_1_ANSWER": "Because this brand is all about empathy, awareness, and connection. We’re building a world that helps people understand autism through different lenses — books, games, and stories. Each subtitle will explore real challenges autistic kids face, and everything we do will be translated into multiple languages to reach families around the world.",
+    "QA_2_QUESTION": "Is it based on a real story?",
+    "QA_2_ANSWER": "Yes. This isn’t just a made-up story. It’s our life. We’re parents of two daughters, one neurotypical, one autistic with ADHD and we live this reality every single day. We're not trying to act like autism experts. We’re just two parents doing our best and sharing our journey to help others understand.",
+    "QA_3_QUESTION": "What will come first the book or the game?",
+    "QA_3_ANSWER": "The book comes first. It’ll launch in Slovak and Czech, and then we’ll translate it into English and other major languages. An audiobook is also in production for families who prefer listening or want to enjoy it together.",
+    "QA_4_QUESTION": "Who is the book for?",
+    "QA_4_ANSWER": "We’re working on a co-op adventure game , something parents and kids can play together. It’s not just a game; it’s a bonding experience. Think storytelling, teamwork, and moments that help build empathy while having fun.",
+    "TALE_OF": "Tale of",
+    "UNDERSTANDING": "Understanding"
+  },
+  "MEDIA": {
+    "MEDIA": "Media",
+    "GIFS": "Gifs",
+    "MEMES": "Memes",
+    "DOWNLOADS": "Downloads",
+    "GIFS_SECTION_DESC": "You can use them on any platform by using any of theese hashtags:",
+    "GIFS_TITLE": "Gifs",
+    "DOWNLOAD": "Download",
+    "COPY": "Copy"
+  },
+  "TOKEN": {
+    "TOKEN_TITLE": "Fuel for Fun, Care & Community",
+    "TOKEN_SUBTITLE": "Our token is more than numbers – it’s a way to support autism awareness, join our family, and unlock Tamitos magic.",
+    "WHAT_IS_TAMI": "What is",
+    "WHAT_IS_TAMI_DESC": "Tamitos Token ($TAMI) is the heartbeat of our ecosystem. It’s how you take part in community decisions, unlock special rewards, and grow with us.",
+    "TOKEN_UTILITIES": "Tami Token Utilities",
+    "GOVERNANCE": "Governance",
+    "GOVERNANCE_DESC": "Vote for Tamitos future.",
+    "REWARDS": "Rewards",
+    "REWARDS_DESC": "Stake your $TAMI and earn perks.",
+    "ACCESS": "Access",
+    "ACCESS_DESC": "Unlock exclusive drops, events & merch.",
+    "IMPACT": "Impact",
+    "IMPACT_DESC": "Part of each token fuels autism-friendly initiatives"
+  },
+  "CHARITY": {
+    "STAT_1_TITLE": "1 in 36 children",
+    "STAT_1_DESC": "Diagnosed with Autism Spectrum Disorder (ASD)",
+
+    "STAT_2_TITLE": "6.1 million children",
+    "STAT_2_DESC": "In the U.S. have been diagnosed with ADHD",
+
+    "STAT_3_TITLE": "1 in 5 children",
+    "STAT_3_DESC": "Faces a mental health disorder each year",
+
+    "STAT_4_TITLE": "75% of teachers",
+    "STAT_4_DESC": "Report managing students with behavioral challenges",
+
+    "STAT_5_TITLE": "53% of caregivers",
+    "STAT_5_DESC": "Say mainstream entertainment doesn't reflect their needs"
+  },
+  "NAVIGATION": {
+    "HOME": "Home",
+    "NFT_COLLECTION": "NFT Collection"
+  }
+}

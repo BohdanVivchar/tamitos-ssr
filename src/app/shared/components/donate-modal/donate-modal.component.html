@@ -1,0 +1,86 @@
+<div class="w-full h-full md:px-[6.25rem]">
+  <div
+    class="rounded-[1.25re] md:rounded-[6.6875rem] bg-white bg-[url('/assets/images/hero/hero-bg.png')] bg-center bg-cover p-4 md:p-[4.875rem] relative"
+  >
+    <button
+      class="absolute md:top-[3rem] md:right-[7rem] top-4 right-2"
+      (click)="closeModal()"
+    >
+      <span
+        class="material-symbols-rounded text-black text-[2rem] md:text-[5rem]"
+      >
+        close
+      </span>
+    </button>
+    <p
+      class="text-text text-center max-w-[52rem] uppercase font-extrabold text-[2.5rem] md:text-[7.5rem] mx-auto leading-[0.8]"
+    >
+      Raising for kids with
+    </p>
+    <img
+      class="max-w-[61.3125rem] w-full mx-auto translate-y-[-30%]"
+      src="/assets/images/raising-modal/Autism Spectrum.png"
+      alt=""
+    />
+
+    <form [formGroup]="donateForm" class="grid md:grid-cols-2 gap-[1.25rem]">
+      <div class="space-y-[1.25rem]">
+        <div class="input_container">
+          <label for="walletAddress">Wallet Address</label>
+          <!-- <input
+            type="text"
+            id="walletAddress"
+            placeholder="Enter wallet address"
+            formControlName="walletAddress"
+            autocomplete="off"
+            class=""
+            value="0x2Db732BA0057a632d6C4a6703a86423f296A2552"
+          /> -->
+          <p>
+            {{ '0x2Db732BA0057a632d6C4a6703a86423f296A2552' | addressSlice }}
+          </p>
+        </div>
+        <div class="input_container">
+          <label for="raised">Raised already</label>
+          <!-- <input
+            type="text"
+            id="raised"
+            placeholder="Enter amount"
+            formControlName="raised"
+            class=""
+          /> -->
+          <p>$ 7,200,364</p>
+        </div>
+        <a
+          class="block"
+          href="https://etherscan.io/address/0x2Db732BA0057a632d6C4a6703a86423f296A2552"
+          target="_blank"
+        >
+          <ta-button class="md:max-w-[50%] block"> Verify addres </ta-button>
+        </a>
+      </div>
+
+      <div class="flex flex-col gap-[1.25rem]">
+        <div class="input_container flex-1">
+          <label for="description">Raised already</label>
+          <!-- <textarea
+            type="text"
+            id="description"
+            formControlName="description"
+            placeholder="Enter description"
+            class="h-full"
+          ></textarea> -->
+          <p class="font-semibold">
+            We are Tamitos Charity, a non-profit initiative focused on using
+            creativity, community and Web3 technology to bring positive impact
+            to society. Together we build opportunities where innovation meets
+            compassion.
+          </p>
+        </div>
+        <ta-button class="block shrink-0" color="purple" (click)="goToLink()">
+          View projects
+        </ta-button>
+      </div>
+    </form>
+  </div>
+</div>

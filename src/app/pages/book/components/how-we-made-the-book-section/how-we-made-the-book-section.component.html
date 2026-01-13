@@ -1,0 +1,37 @@
+<section
+  #trigger
+  class="md:pt-[6.25rem] py-[2rem] md:pb-[5.375rem] px-4 md:px-[4.8125rem] bg-[url('/assets/images/home/what-we-create-bg.png')] bg-cover bg-center shadow-bg md:block"
+>
+  <p
+    class="max-w-[57.0625rem] text-[3rem] text-text md:text-[7.5rem] text-center font-extrabold mx-auto mb-8 md:mb-[3.6875rem] leading-[0.8] relative z-[1]"
+  >
+    {{ 'BOOK.HOW_WE_MADE_THE_BOOK' | translate }}
+  </p>
+
+  <div class="">
+    <swiper-container
+      #swiper
+      class="swiper"
+      slides-per-view="auto"
+      loop="true"
+      centered-slides="true"
+      initial-slide="3"
+    >
+      @for (video of videos; track $index) {
+        <swiper-slide class="!w-fit p-8 transition-all duration-300">
+          <video
+            #videoElement
+            class="w-full md:w-auto md:h-[36.25rem] rounded-[1.25rem]"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source [src]="video" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </swiper-slide>
+      }
+    </swiper-container>
+  </div>
+</section>

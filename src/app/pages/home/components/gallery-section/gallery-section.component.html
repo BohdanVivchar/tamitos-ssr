@@ -1,0 +1,52 @@
+<section
+  class="overflow-hidden w-full relative space-y-4 md:space-y-[1.5rem] py-8 md:py-[5.1875rem] pointer-events-none"
+>
+  <p
+    class="text-text font-extrabold text-center text-[2.5rem] md:text-[15.75rem] uppercase md:translate-y-[4rem]"
+  >
+    #memes
+  </p>
+  <div
+    class="carousel-track flex gap-4 md:gap-[1.5rem] w-max animate-carousel-left h-[12rem] md:h-[32.9375rem]"
+    [style.animationDuration]="'50s'"
+    (animationiteration)="onAnimationIteration()"
+  >
+    @for (img of duplicatedImages(); track trackByFn(i); let i = $index) {
+    <div
+      class="rounded-[1.25rem] overflow-hidden"
+      [ngStyle]="{
+        width: img.width
+      }"
+    >
+      <img
+        class="w-full h-full object-cover object-center"
+        [src]="img.url"
+        loading="lazy"
+        [alt]="'Image ' + (i + 1)"
+      />
+    </div>
+
+    }
+  </div>
+
+  <div
+    class="carousel-track flex gap-4 md:gap-[1.5rem] w-max animate-carousel-right h-[12rem] md:h-[32.9375rem]"
+    [style.animationDuration]="'50s'"
+  >
+    @for (img of duplicatedImages(); track trackByFn(i); let i = $index) {
+    <div
+      class="rounded-[1.25rem] overflow-hidden"
+      [ngStyle]="{
+        width: img.width
+      }"
+    >
+      <img
+        class="w-full h-full object-cover object-center"
+        [src]="img.url"
+        loading="lazy"
+        [alt]="'Image ' + (i + 1)"
+      />
+    </div>
+    }
+  </div>
+</section>

@@ -1,0 +1,22 @@
+<section
+  class="rounded-[1.25rem] md:rounded-[7.5rem] bg-[#FFA94D] bg-[url('/assets/images/book/illustrated/bg.png')] bg-cover bg-center text-white p-4 md:px-[2.6rem] md:py-[6.0625rem]"
+>
+  <p
+    class="text-center max-w-[57.5625rem] text-[2.5rem] md:text-[8.5744rem] font-extrabold mx-auto uppercase"
+  >
+    {{ 'BOOK.ILLUSTRATIONS' | translate }}
+    <!-- <span class="font-secondary font-[400]">N.Surname</span> -->
+  </p>
+
+  <div class="grid md:grid-cols-2 gap-[0.8625rem]">
+    @for(image of gallery; track image) {
+    <div class="w-full aspect-[913.93/462.54] rounded-[1.8125rem]">
+      <img
+        [src]="`/assets/images/book/illustrated/${image}`"
+        alt="Illustration"
+        class="w-full h-full object-cover object-center"
+      />
+    </div>
+    }
+  </div>
+</section>

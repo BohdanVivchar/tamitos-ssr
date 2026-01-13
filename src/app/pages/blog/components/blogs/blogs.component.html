@@ -1,0 +1,54 @@
+<section class="pt-[2rem] md:pt-[8.25rem]">
+  <p
+    class="tetx-[#3E3558] text-[3rem] md:text-[5.5rem] text-center font-extrabold"
+  >
+    Browse by <span class="font-secondary">category</span>
+  </p>
+
+  <div
+    class="flex items-center gap-4 md:gap-6 justify-center mt-[1rem] md:mt-[3.125rem] mb-[1rem] md:mb-[5rem]"
+  >
+    <div
+      class="rounded-[1.5rem] border border-[#3E3558] md:px-[2rem] md:py-[1rem] py-2 px-[1rem] bg-white invert"
+    >
+      <p class="md:text-[2rem] text-[#3E3558] font-bold">All</p>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 px-4 md;px-[3.9813rem] gap-4 md:gap-[2.4rem]">
+    @for(blog of blogState.blogs(); track blog.id){
+    <ta-blog-card [blog]="blog" />
+    }
+  </div>
+
+  <!-- pagination -->
+
+  @if(blogState.maxPages() > 1){
+  <div class="invert flex items-center gap-4 justify-center">
+    <button
+      class="w-[3rem] md:w-[4.4375rem] aspect-square rounded-full bg-white/20 flex items-center justify-center"
+      [ngClass]="{
+        'opacity-50 pointer-events-none': blogState.page() <= 1
+      }"
+    >
+      <span class="material-symbols-rounded text-[2.5rem] text-white">
+        arrow_left_alt
+      </span>
+    </button>
+
+    <button
+      class="w-[3rem] md:w-[4.4375rem] aspect-square rounded-full bg-white/20 flex items-center justify-center"
+      [ngClass]="{
+        'opacity-50 pointer-events-none':
+          blogState.maxPages() === blogState.page()
+      }"
+    >
+      <span
+        class="material-symbols-rounded text-[2.5rem] text-white rotate-180"
+      >
+        arrow_left_alt
+      </span>
+    </button>
+  </div>
+  }
+</section>

@@ -1,0 +1,18 @@
+.title-gradient {
+  background: var(
+    --tam,
+    linear-gradient(
+      90deg,
+      #ff6b6b 0%,
+      #ffa94d 17.81%,
+      #ffd43b 36.13%,
+      #69db7c 52.51%,
+      #38d9a9 67.62%,
+      #4dabf7 84.65%,
+      #b197fc 100%
+    )
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

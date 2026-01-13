@@ -1,0 +1,69 @@
+<div
+  class="rounded-[7.7781rem] relative cursor-pointer active:scale-[0.98] transition-all duration-300"
+  [ngClass]="{
+    ' h-[3rem] md:h-[3rem]': size === 'small',
+    'h-[3.6rem]': size === 'base',
+    ' h-[4rem] md:h-[6.4375rem]': size === 'medium',
+  }"
+>
+  <div
+    class="absolute w-full h-full inset-0 rounded-[7.7781rem]"
+    [ngStyle]="{ backgroundColor: 'black' }"
+  ></div>
+  <div
+    class="relative z-10 rounded-[7.7781rem] h-full translate-x-[-0.4375rem] translate-y-[-0.4375rem] hover:translate-x-0 hover:translate-y-0 transition-transform duration-300 flex items-center"
+    [ngClass]="{
+      rainbow: color === 'rainbow',
+      'bg-[#B197FC]': color === 'purple',
+      'bg-white': color !== 'purple',
+      'p-[0.3rem] md:p-[0.3rem]': size === 'small',
+      'p-[0.3rem] md:p-[0.6875rem]': size === 'medium',
+      'p-[0.3rem] md:p-[0.35rem]': size === 'base',
+    }"
+  >
+    <div
+      class="flex items-center justify-center w-full"
+      [ngClass]="{
+        'px-[0.75rem]': size === 'small',
+        'px-[2.1875rem]': size === 'medium',
+      }"
+    >
+      <p
+        class="font-extrabold whitespace-nowrap"
+        [ngClass]="{
+          'text-[1rem]': size === 'small',
+          'text-[1.135rem]': size === 'base',
+          'text-[1.25rem] md:text-[2rem] ': size === 'medium',
+          'text-white': type === 'download',
+        }"
+      >
+        <ng-content></ng-content>
+      </p>
+    </div>
+
+    <div
+      class="h-full aspect-square shrink-0 rounded-full bg-black flex items-center justify-center"
+      [ngClass]="{
+        invert: color === 'purple',
+      }"
+    >
+      @if (type !== 'download') {
+        <img
+          class=""
+          [ngClass]="{
+            'rotate-45': type !== 'link',
+            'w-[0.77rem]': size === 'small',
+            'w-[1.6062rem]': size === 'medium',
+            'w-[0.85rem]': size === 'base',
+          }"
+          src="/assets/icons/button-arrow.svg"
+          alt="icon"
+        />
+      } @else {
+        <span class="material-symbols-rounded text-white font-bold text-[2rem]">
+          vertical_align_bottom
+        </span>
+      }
+    </div>
+  </div>
+</div>

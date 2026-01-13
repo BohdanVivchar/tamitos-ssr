@@ -1,0 +1,143 @@
+<section class="py-[calc(var(--header-height)+1rem)]">
+  <div
+    class="md:min-h-screen h-fit rounded-[1.6rem] md:rounded-[7.5rem] py-8 px-4 md:px-[7.5rem] bg-cover bg-center md:py-[5.3125rem] relative gap-[1.875rem] md:gap-[6.1063rem] w-full md:w-auto btn_bright"
+    [ngStyle]="{
+      backgroundColor: selectedTamitos().background,
+      backgroundImage: 'url(\'/assets/images/meet-the-tamitos/bg-detailed.png\')',
+    }"
+  >
+    <div class="flex-1 flex flex-col relative z-[2]">
+      <div
+        class="flex flex-col-reverse md:flex-row items-center gap-[1.875rem] md:gap-[6.1063rem] flex-1"
+      >
+        <div class="shrink-0 w-full md:w-[43.25rem] aspect-square">
+          <img class="w-full h-full object-cover object-center" [src]="tamitosImgage()" alt="" />
+        </div>
+        <div class="md:block flex flex-col gap-[1.575rem]">
+          <ul class="md:flex gap-[0.9375rem] hidden">
+            @for (state of states(); track state.state; let i = $index) {
+              <li
+                class="w-[15%] cursor-pointer mx-auto md:mr-auto md:w-[9rem] aspect-square shrink-0 rounded-[1.225rem] border-[0.25rem] overflow-hidden"
+                [ngClass]="{
+                  'md:p-4 p-2': state.state,
+                }"
+                (click)="setState(i)"
+              >
+                <img
+                  class="w-full h-full object-contain object-center"
+                  [src]="state.image"
+                  loading="lazy"
+                  alt="icon"
+                />
+              </li>
+            }
+          </ul>
+          <p class="text-[2rem] md:text-[11rem] font-extrabold text-white leading-none mt-[6rem]">
+            {{ selectedTamitos().name | translate }}
+          </p>
+          <p class="text-[0.95rem] md:text-[2.75rem] text-white font-bold max-w-[36rem] mt-[2rem]">
+            "{{ selectedTamitos().smallDescription }}"
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-[11rem] mt-[7rem]">
+      <div class="flex-1 text-white">
+        <p class="text-[2.75rem] font-bold">{{ selectedTamitos().descriptionTitle }}</p>
+        <p class="text-[1.5rem] font-semibold leading-[1.5] my-[3.5rem]">
+          {{ selectedTamitos().description | translate }}
+        </p>
+
+        <div
+          class="flex p-[2rem] pr-[4rem] rounded-[2rem] bg-[#FFFFFF33] justify-between w-full md:w-[90%]"
+        >
+          <div>
+            <p class="text-[0.75rem] md:text-[1.25rem] text-white/60 mb-2">
+              {{ 'TAMITOS.REPRESENTS' | translate }}
+            </p>
+            <p class="text-[1rem] md:text-[1.5rem] text-white">
+              {{ selectedTamitos().reperesents | translate }}
+            </p>
+          </div>
+          <div class="w-[0.0625rem] bg-white/60 shrink-0"></div>
+          <div>
+            <p class="text-[0.75rem] md:text-[1.25rem] text-white/60 mb-2">
+              {{ 'TAMITOS.SPECIAL_ABILITY' | translate }}
+            </p>
+            <p class="text-[1rem] md:text-[1.5rem] text-white">
+              {{ selectedTamitos().special_ability | translate }}
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-1 grid grid-cols-2 gap-[2rem]">
+        <ta-shadow-container borderRadius="6rem">
+          <div class="aspect-square bg-white">
+            <img
+              class="size-full object-cover object-center"
+              [src]="selectedTamitos().images.hat"
+              alt=""
+            />
+          </div>
+        </ta-shadow-container>
+        <ta-shadow-container borderRadius="6rem">
+          <div class="aspect-square bg-white">
+            <img
+              class="size-full object-cover object-center"
+              [src]="selectedTamitos().images['hat-happy']"
+              alt=""
+            />
+          </div>
+        </ta-shadow-container>
+        <ta-shadow-container borderRadius="6rem">
+          <div class="aspect-square bg-white">
+            <img
+              class="size-full object-cover object-center"
+              [src]="selectedTamitos().images['hat-happy-glasses']"
+              alt=""
+            />
+          </div>
+        </ta-shadow-container>
+        <ta-shadow-container borderRadius="6rem">
+          <div class="aspect-square bg-white">
+            <img
+              class="size-full object-cover object-center"
+              [src]="selectedTamitos().images['hat-happy-glasses-suit']"
+              alt=""
+            />
+          </div>
+        </ta-shadow-container>
+      </div>
+    </div>
+
+    <div>
+      <p class="text-[7.5rem] text-white font-extrabold text-center mt-[16rem]">Highlights</p>
+      <swiper-container
+        #swiper
+        class="swiper"
+        slides-per-view="auto"
+        loop="true"
+        centered-slides="true"
+        initial-slide="3"
+      >
+        @for (video of videos; track $index) {
+          <swiper-slide class="!w-fit p-8 transition-all duration-300">
+            <video
+              #videoElement
+              class="w-full md:w-auto md:h-[36.25rem] rounded-[1.25rem]"
+              autoplay
+              muted
+              loop
+              playsinline
+            >
+              <source [src]="video" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </swiper-slide>
+        }
+      </swiper-container>
+    </div>
+  </div>
+</section>

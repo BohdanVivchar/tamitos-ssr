@@ -1,0 +1,59 @@
+<section
+  class="md:rounded-[5.5rem] bg-[#3E3558] p-4 md:p-[5.4375rem] bg-[url('/assets/images/token/roadmap-bg.png')] text-white"
+  #trigger
+>
+  <p
+    class="font-secondary text-[2.5rem] md:text-[4.5rem] rotate-[-2.27deg] text-center"
+  >
+    Tamitos toKen
+  </p>
+  <p
+    class="text-[2.5rem] md:text-[7.5rem] font-extrabold text-center mb-[1rem] md:mb-[5.5rem]"
+  >
+    Roadmap
+  </p>
+
+  <ul class="relative space-y-[1rem] md:space-y-[1.3125rem]">
+    <img
+      class="h-full w-[0.075rem] absolute left-[3.438rem] top-0"
+      src="/assets/images/token/roadmap-dot-line.png"
+      alt=""
+    />
+
+    @for(card of cards; track card) {
+    <li class="flex items-center gap-0 md:gap-[2.4063rem] relative z-[1]">
+      <div
+        class="bg-[#FF6B6B] rounded-full shrink-0 w-[6.875rem] aspect-square hidden md:block"
+        [ngStyle]="{
+          backgroundColor: card.color
+        }"
+      >
+        <img
+          class="w-full h-full object-contain object-center"
+          [src]="card.image"
+          alt=""
+        />
+      </div>
+
+      <div
+        class="rounded-[1rem] md:rounded-[2.25rem] px-[1rem] md:px-[5rem] flex justify-between w-full items-center h-[6.5rem] md:h-[13.875rem]"
+        [ngStyle]="{
+          backgroundColor: card.color
+        }"
+      >
+        <p
+          class="text-[1.5rem] md:text-[4.5812rem] font-extrabold leading-none whitespace-nowrap"
+        >
+          {{ card.quarter }}
+        </p>
+        <p
+          class="text-[1rem] md:text-[3.5rem] font-extrabold leading-none text-end"
+          [ngStyle]="{ maxWidth: card.maxWidth }"
+        >
+          {{ card.title }}
+        </p>
+      </div>
+    </li>
+    }
+  </ul>
+</section>

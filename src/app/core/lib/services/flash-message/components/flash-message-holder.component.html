@@ -1,0 +1,29 @@
+<div class="g-flex g-flex--center">
+  @if (data.icon) {
+  <img
+    class="type-icon g-margin-right--medium"
+    [src]="data.icon"
+    [alt]="data.icon || 'icon'"
+  />
+  }
+  <div
+    class="message f-f-p g-bold f-s-20 g-text-elipsis"
+    [title]="data.message"
+  >
+    <qc-scrolling-text [autoScroll]="true">
+      <p>{{ data.message }}</p>
+    </qc-scrolling-text>
+  </div>
+  <i
+    class="qorpo-copy-icon-filled copy-icon g-clickable"
+    (click)="copyMessage()"
+    (keydown)="closeSnack()"
+    tabindex="0"
+  ></i>
+  <i
+    class="qorpo-cross-icon close-icon g-clickable"
+    (click)="closeSnack()"
+    (keydown)="closeSnack()"
+    tabindex="0"
+  ></i>
+</div>

@@ -1,0 +1,67 @@
+<section
+  class="pt-[calc(var(--header-height))] md:pt-[calc(var(--header-height)-2rem)] min-h-fit"
+>
+  <p class="px-[1rem] text-[2rem] text-center">
+    <strong>Tamitos</strong> are looking for new friends...
+  </p>
+  <p class="text-[3rem] md:text-[8.375rem] text-center text-[#3E3558]">
+    You could be
+  </p>
+
+  <img
+    src="/assets/images/whitelist-page/hero/text.svg"
+    loading="lazy"
+    alt="tags"
+    class="w-[65%] md:w-[38.4375rem] mx-auto mb-[1.9375rem] md:mt-[-2rem]"
+  />
+
+  <swiper-container
+    class="h-full"
+    slides-per-view="auto"
+    loop="true"
+    free-mode="true"
+    free-mode-momentum="true"
+    speed="8000"
+    autoplay-delay="0"
+    autoplay-disable-on-interaction="false"
+    autoplay-pause-on-mouse-enter="true"
+    centered-slides="false"
+  >
+    @for(card of cards; track card.number) {
+    <swiper-slide
+      class="w-[85%] md:w-[31.8125rem] rounded-[1.6rem] md:rounded-[3.5rem] p-[1rem] md:p-[2.5rem] h-[40.5625rem] flex flex-col"
+      [ngStyle]="{ backgroundColor: card.color }"
+    >
+      <div class="flex items-center justify-between">
+        <p
+          class="text-white text-[2.5rem] md:text-[3rem] font-extrabold max-w-[50%] leading-[0.78]"
+        >
+          {{ card.title }}
+        </p>
+        <p class="font-extrabold text-[3rem] md:text-[5.75rem] outlined-text">
+          {{ card.number }}
+        </p>
+      </div>
+
+      <img
+        class="w-[85%] md:w-[18.9375rem] mx-auto"
+        [src]="card.image"
+        alt="image"
+      />
+
+      <div class="mt-auto">
+        <p class="md:text-[1.25rem] text-white">
+          {{ card.description }}
+        </p>
+
+        <img
+          src="/assets/images/whitelist-page/hero/tags.svg"
+          loading="lazy"
+          alt="tags"
+          class="w-[20.875rem] mt-[1.15rem]"
+        />
+      </div>
+    </swiper-slide>
+    }
+  </swiper-container>
+</section>

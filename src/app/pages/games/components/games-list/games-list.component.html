@@ -1,0 +1,46 @@
+<section class="pb-[6.3rem] pt-[1rem] px-[3rem]">
+  <h2
+    class="leading-none font-extrabold text-[5.5rem] text-center mb-[4.66rem]"
+  >
+    Choose the <span class="font-secondary">game</span>
+  </h2>
+
+  <ul class="grid grid-cols-3 gap-[2rem]">
+    @for(game of games; track game){
+    <li
+      class="rounded-[2.77rem] bg-[#FCEFE1] shadow-[0.9773rem_1.0384rem_0_0_#3E3558] p-[0.38rem]"
+    >
+      <div
+        class="w-full h-[31rem] overflow-hidden rounded-[2.77rem] bg-[#FCEFE1]"
+        (click)="openGame(game.name)"
+      >
+        <img
+          class="size-full object-center object-cover hover:scale-105 transition-transform duration-300 cursor-pointer"
+          [src]="game.imageUrl"
+          alt=""
+        />
+      </div>
+
+      <div class="mt-8 px-8">
+        <div
+          class="rounded-[1rem] bg-white w-fit"
+          (click)="openGame(game.name)"
+        >
+          <p class="text-[1.5rem] px-[2rem] py-[0.5rem] text-text">
+            Tale of Understanding
+          </p>
+        </div>
+
+        <p class="text-text text-[2rem] font-extrabold mt-10">
+          {{ game.title }}
+        </p>
+
+        <p class="text-text text-[1.5rem] leading-[1.5] mt-2 mb-10">
+          Play colorful minigames, solve fun puzzles, and explore exciting
+          challenges designed just for kids.
+        </p>
+      </div>
+    </li>
+    }
+  </ul>
+</section>

@@ -1,0 +1,87 @@
+<section
+  #trigger
+  class="mt-[2rem] md:mt-[10.3125rem] mb-[2rem] md:mb-[3.6875rem]"
+>
+  <div
+    class="flex items-center gap-[0.7362rem] overflow-hidden carousel-track animate-carousel-right w-max"
+    [style.animationDuration]="'100s'"
+  >
+    @for(item of array; track item;) {
+    <div class="flex items-center gap-[0.7362rem] shrink-0">
+      <p
+        class="text-[#FF6B6B] text-[2.5rem] md:text-[5.6188rem] font-extrabold translate-y-[8%] whitespace-nowrap"
+      >
+        Why It’s Sweet to Hold a Tamito
+      </p>
+      <img
+        class="w-[3rem] md:w-[5.375rem]"
+        src="/assets/images/products/coming-soon-image.png"
+        loading="lazy"
+        alt="image"
+      />
+    </div>
+    }
+  </div>
+  <div
+    class="flex items-center gap-[0.7362rem] overflow-hidden carousel-track animate-carousel-left w-max"
+    [style.animationDuration]="'100s'"
+  >
+    @for(item of array; track item;) {
+    <div class="flex items-center gap-[0.7362rem] shrink-0">
+      <p
+        class="text-[#FF6B6B] text-[2.5rem] md:text-[5.6188rem] font-extrabold translate-y-[8%] whitespace-nowrap"
+      >
+        Why It’s Sweet to Hold a Tamito
+      </p>
+      <img
+        class="w-[3rem] md:w-[5.375rem]"
+        src="/assets/images/products/coming-soon-image.png"
+        loading="lazy"
+        alt="image"
+      />
+    </div>
+    }
+  </div>
+
+  <div class="space-y-4 md:space-y-[3.375rem]">
+    @for(card of cards; track card;) {
+    <div
+      class="md:rounded-[2.5rem] bg-center bg-cover min-h-[80vh] grid md:grid-cols-2 p-4 md:p-[1.7375rem] gap-6 md:gap-0 shadow-lg"
+      [ngStyle]="{
+            backgroundColor: card.bgColor,
+        }"
+      [lazyBackground]="card.bgImage"
+    >
+      <div
+        class="flex items-center md:items-start flex-col justify-between md:pl-[3.75rem] md:py-[4.375rem] py-4"
+      >
+        <p
+          class="text-[3rem] md:text-[6.8125rem] font-extrabold text-white leading-none mb-[3rem] md:mb-[2.6875rem] text-center md:text-left"
+          [innerHTML]="card.title"
+          [ngClass]="{
+            invert: card.invert
+          }"
+        ></p>
+        <p
+          class="text-white md:text-[2rem] max-w-[37.5rem] mb-auto leading-none"
+          [ngClass]="{
+            invert: card.invert
+          }"
+        >
+          {{ card.description }}
+        </p>
+        <ta-button class="mt-[2rem]"> Coming soon </ta-button>
+      </div>
+
+      <div class="flex items-center justify-center w-[80%] mx-auto">
+        <img
+          class="w-full rounded-[2.3563rem]"
+          [src]="card.image"
+          loading="lazy"
+          alt="image"
+        />
+      </div>
+    </div>
+    }
+  </div>
+</section>

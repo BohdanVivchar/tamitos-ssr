@@ -1,0 +1,52 @@
+@if(blog(); as blog){
+<section class="">
+  <div
+    class="md:rounded-b-[5.5rem] bg-[#3E3558] md:p-[1.875rem] flex flex-col md:flex-row text-white pt-[calc(var(--header-height)+0.2rem)] md:pt-[calc(var(--header-height)+2rem)]"
+  >
+    <div
+      class="md:h-[50.1875rem] md:w-auto w-full aspect-[937/803] shrink-0 md:rounded-[4.375rem] overflow-hidden"
+    >
+      <img
+        class="w-full h-full object-cover object-center"
+        [src]="blog.thumbnail_image.url || ''"
+        loading="lazy"
+        alt=""
+      />
+    </div>
+    <div class="flex-1 md:p-[1.875rem] p-4 flex flex-col">
+      <div
+        class="hidden md:flex items-center gap-4 mb-[3.0313rem] opacity-0 cursor-default"
+      >
+        <div
+          class="rounded-[1.5rem] bg-white/20 flex items-center px-[2.3438rem] py-[1.1875rem]"
+        >
+          <p class="text-[1.5rem] text-white font-semibold">Tag 01</p>
+        </div>
+      </div>
+
+      <h1 class="text-[2rem] md:text-[4rem] font-bold mb-[1rem] md:mb-[2rem]">
+        {{ blog.title }}
+      </h1>
+      <p class="md:text-[1.65rem]">
+        {{ blog.annotation }}
+      </p>
+
+      <div class="flex items-center gap-4 mt-[2rem] md:mt-auto">
+        <div
+          class="rounded-full bg-[#B197FC] w-[2.5rem] md:w-[4.0625rem] shrink-0"
+        >
+          <img
+            class="w-full h-full object-cover object-center"
+            src="/assets/images/tamitos/Loneliness.png"
+            alt=""
+          />
+        </div>
+
+        <p class="text-white/80 md:text-[1.5rem]">
+          {{ blog.published_at | ordinalDate }}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+}

@@ -1,0 +1,39 @@
+<section class="py-8 md:py-[8.0625rem] md:px-[6.25rem]" #trigger>
+  <p
+    class="text-center font-extrabold text-[4rem] md:text-[10.4375rem] text-[#3E3558] md:translate-y-[10%] leading-[0.8] uppercase max-w-[87.5rem] mx-auto"
+  >
+    {{ 'HOME.JOIN_THE_MOVEMENT' | translate }}
+  </p>
+
+  <div
+    class="md:rounded-[2.5rem] p-4 md:p-[5rem] bg-[url('/assets/images/notifications/bg.png')] bg-cover bg-center text-[#3E3558] relative z-[10] grid md:grid-cols-2 md:gap-[3.125rem]"
+  >
+    <div>
+      <p class="text-[3rem] md:text-[4.6569rem] font-extrabold capitalize">
+        {{ 'HOME.GET_FRIENDLY' | translate }}
+      </p>
+      <p class="text-[3rem] md:text-[4.6569rem] font-secondary">
+        {{ 'HOME.NOTIFICATION' | translate }}
+      </p>
+    </div>
+
+    <div class="space-y-[1.5625rem] relative z-[2]">
+      <input
+        [placeholder]="'HOME.NAME' | translate"
+        class="md:h-[7.125rem] rounded-[2rem] bg-white/20 p-4 md:p-[2.75rem] text-white md:text-[2rem] font-semibold w-full placeholder:text-white/70"
+      />
+      <input
+        [placeholder]="'HOME.EMAIL' | translate"
+        class="md:h-[7.125rem] rounded-[2rem] bg-white/20 p-4 md:p-[2.75rem] text-white md:text-[2rem] font-semibold w-full placeholder:text-white/70"
+      />
+
+      <ta-button class="block"> {{ 'HOME.NOTIFY_ME' | translate }}</ta-button>
+    </div>
+    <img
+      class="md:absolute bottom-0 left-0 w-full md:w-[50.1875rem] z-[0]"
+      src="/assets/images/notifications/img.png"
+      loading="lazy"
+      alt="img"
+    />
+  </div>
+</section>

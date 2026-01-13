@@ -1,0 +1,44 @@
+@if(isOpen()){
+<div
+  @slideInFromLeft
+  class="fixed bottom-[3.375rem] z-[20] left-[3.8rem] h-[14.25rem] w-[37.375rem] bg-[#FFA94D] rounded-[2.5rem] bg-[url('/assets/images/home/book-bg.png')] bg-no-repeat bg-cover p-[0.75rem] md:flex items-center hidden"
+>
+  <button class="absolute top-[1.8rem] right-8" (click)="closeBox()">
+    <span class="material-symbols-rounded font-bold text-white"> close </span>
+  </button>
+
+  <div class="w-[12rem] h-full shrink-0">
+    <img
+      class="w-full h-full object-contain object-center rounded-[1.25rem]"
+      src="/assets/images/home/book-live-image.png"
+      alt="book"
+    />
+  </div>
+
+  <div class="flex flex-col items-start ml-[2.2rem] mt-8">
+    <p class="text-[2rem] text-white font-black mb-2">TAMITOS book</p>
+    <p class="text-[2rem] text-white font-black">
+      is <span class="font-secondary">LIVE.</span>
+    </p>
+
+    <div class="flex gap-[0.88rem] mt-[1.3rem]">
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://www.pantarhei.sk/618802-tamitos-pribeh-porozumenia-nina-bakalova-rastislav-bakala?_gl=1*131l1t5*_up*MQ..*_ga*MzgyMDk3Mjc0LjE3NjUyMDI0MDc.*_ga_EK2JXMGZQX*czE3NjUyMDI0MDYkbzEkZzAkdDE3NjUyMDI0MDYkajYwJGwwJGgxNzQ3NTY5NjQ2"
+      >
+        <ta-button size="small">Panta Rhei</ta-button></a
+      >
+
+      <a
+        href="https://www.martinus.sk/3693321-tamitos-pribeh-porozumenia/kniha"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <ta-button size="small">Martinus</ta-button>
+      </a>
+    </div>
+  </div>
+</div>
+
+}

@@ -1,0 +1,78 @@
+.shadow-bg {
+  position: relative;
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0) 0%, #fcf8f1 100%);
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      #fcf8f1 100%
+    );
+  }
+}
+
+.tamitos-logo {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 1.5s ease-in-out;
+
+  &:nth-child(1) {
+    transform: translate(-52%, -75%) rotate(-23deg);
+  }
+  &:nth-child(2) {
+    transform: translate(-42%, -50%) rotate(20deg);
+  }
+  &:nth-child(3) {
+    transform: translate(-62%, -185%) rotate(15deg);
+  }
+  &:nth-child(4) {
+    transform: translate(-52%, 88%) rotate(-5deg);
+  }
+  &:nth-child(5) {
+    transform: translate(-46%, -0%) rotate(-15deg);
+  }
+  &:nth-child(6) {
+    transform: translate(-52%, -215%) rotate(-15deg);
+  }
+  &:nth-child(7) {
+    transform: translate(-52%, -135%) rotate(-15deg);
+  }
+  &:nth-child(8) {
+    transform: translate(-62%, -25%) rotate(28deg);
+  }
+  &:nth-child(9) {
+    transform: translate(-45%, -175%) rotate(1deg);
+  }
+  &:nth-child(10) {
+    transform: translate(-66%, -25%) rotate(-6deg);
+  }
+  &:nth-child(11) {
+    transform: translate(-56%, 12%) rotate(-5deg);
+  }
+  &:nth-child(12) {
+    transform: translate(-56%, 5%) rotate(-12deg);
+  }
+  &:nth-child(13) {
+    transform: translate(-56%, -5%) rotate(-12deg);
+  }
+  &:nth-child(14) {
+    transform: translate(-56%, 5%) rotate(-12deg);
+  }
+}

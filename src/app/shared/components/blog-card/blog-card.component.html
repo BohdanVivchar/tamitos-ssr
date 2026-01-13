@@ -1,0 +1,55 @@
+@if(blog){
+<div
+  class="flex flex-col"
+  [ngClass]="{
+    'text-[#3E3558]': !small,
+    'text-white': small
+  }"
+>
+  <div
+    class="w-full aspect-[877/756] shrink-0 overflow-hidden rounded-[0.5rem] md:rounded-[4.125rem] cursor-pointer"
+    (click)="goToBlog()"
+  >
+    <img
+      class="w-full h-full object-cover object-center hover:scale-[1.03] transition-all duration-200"
+      [src]="blog.thumbnail_image.url"
+      loading="lazy"
+      alt=""
+    />
+  </div>
+
+  <div
+    class="space-y-[0.8rem] py-4"
+    [ngClass]="{
+      'md:p-[1rem]': small,
+      'md:space-y-[1.5rem] md:p-[2.5rem]': !small
+    }"
+  >
+    <p
+      [ngClass]="{
+        'md:text-[1.5rem]': !small,
+        'text-[1rem]': small
+      }"
+    >
+      {{ blog.published_at | ordinalDate }}
+    </p>
+    <p
+      class="font-bold"
+      [ngClass]="{
+        'md:text-[3rem] text-[1.5rem]': !small,
+        'text-[2rem]': small
+      }"
+    >
+      {{ blog.title }}
+    </p>
+    <p
+      [ngClass]="{
+        'md:text-[1.5rem]': !small,
+        'text-[1rem]': small
+      }"
+    >
+      {{ blog.content }}
+    </p>
+  </div>
+</div>
+}

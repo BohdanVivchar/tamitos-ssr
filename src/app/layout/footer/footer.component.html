@@ -1,0 +1,54 @@
+<footer
+  class="p-4 md:p-[6.25rem] bg-[#B197FC] rounded-t-[2.5rem] bg-[url('/assets/images/footer/bg.png')] bg-cover bg-center text-[#3E3558] relative"
+  #trigger
+>
+  <p
+    class="font-secondary text-[2.5rem] md:text-[9.375rem] uppercase text-center translate-y-[32%] whitespace-nowrap"
+  >
+    {{ 'HOME.AUSTIN_AWARENESS' | translate }}
+  </p>
+
+  <img class="w-full invert" src="/assets/icons/logo-text.svg" alt="logo" />
+
+  <div class="md:absolute left-1/2 bottom-0 md:translate-x-[-50%] z-[10]">
+    <img
+      class="w-[51.375rem]"
+      src="/assets/images/footer/decor.png"
+      loading="lazy"
+      alt="decor"
+    />
+  </div>
+
+  <div class="h-[0.3125rem] bg-white/25 my-[2.3438rem]"></div>
+
+  <div
+    class="flex flex-col md:flex-row justify-between text-base md:text-[2rem] font-secondary"
+  >
+    <div class="flex flex-col justify-between gap-[2.375rem]">
+      <div class="uppercase flex items-center gap-[4.75rem]">
+        <a class="" href="#">Privacy p0licy</a>
+        <a class="" href="#">C00kies</a>
+      </div>
+      <a href="mailto:support&#64;tamitos.com">Support&#64;tamitos.com</a>
+      <p class="md:text-[1.5rem] font-primary font-light">
+        2025<span class="font-secondary">TAMITOS. All rights reserved</span>
+      </p>
+    </div>
+
+    <div class="space-y-[1.6563rem]">
+      <p class="text-[2rem] font-secondary">
+        {{ 'HOME.CHAT_WITH_US' | translate }}
+      </p>
+
+      <div
+        class="flex items-center gap-[1.0313rem] bg-white rounded-[2.2612rem] p-[0.7813rem]"
+      >
+        @for(social of socials; track social.name) {
+        <a [href]="social.link" class="hover:scale-95 transition">
+          <img class="w-[4.4063rem]" [src]="social.icon" [alt]="social.name" />
+        </a>
+        }
+      </div>
+    </div>
+  </div>
+</footer>

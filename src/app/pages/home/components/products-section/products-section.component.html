@@ -1,0 +1,75 @@
+<section #trigger>
+  @if (!withTitle) {
+    <div
+      class="flex items-center gap-[0.7362rem] overflow-hidden carousel-track animate-carousel-right w-max"
+      [style.animationDuration]="'70s'"
+    >
+      @for (item of array; track item) {
+        <div class="flex items-center gap-[0.7362rem] shrink-0">
+          <p
+            class="text-[#FF6B6B] text-[3rem] md:text-[5.6188rem] font-extrabold translate-y-[8%] whitespace-nowrap"
+          >
+            {{ 'HOME.COMING_SOON' | translate }}
+          </p>
+          <img
+            class="w-[3rem] md:w-[5.375rem]"
+            src="/assets/images/products/coming-soon-image.png"
+            loading="lazy"
+            alt="image"
+          />
+        </div>
+      }
+    </div>
+    <div
+      class="flex items-center gap-[0.7362rem] overflow-hidden carousel-track animate-carousel-left w-max"
+      [style.animationDuration]="'70s'"
+    >
+      @for (item of array; track item) {
+        <div class="flex items-center gap-[0.7362rem] shrink-0">
+          <p
+            class="text-[#FF6B6B] text-[3rem] md:text-[5.6188rem] font-extrabold translate-y-[8%] whitespace-nowrap"
+          >
+            {{ 'HOME.COMING_SOON' | translate }}
+          </p>
+          <img
+            class="w-[3rem] md:w-[5.375rem]"
+            src="/assets/images/products/coming-soon-image.png"
+            loading="lazy"
+            alt="image"
+          />
+        </div>
+      }
+    </div>
+  } @else {
+    <p class="font-secondary text-[4rem] md:text-[10.4775rem] block translate-y-[15%] text-center">
+      Tamitos
+    </p>
+    <p class="font-extrabold text-[3.5rem] md:text-[10.4375rem] text-center">
+      {{ 'HOME.ECOSYSTEM_SUBTITLE' | translate }}
+    </p>
+  }
+
+  <div class="space-y-4 md:space-y-[3.375rem]">
+    @for (card of cards(); track card) {
+      <div
+        class="md:rounded-[2.5rem] bg-center bg-cover min-h-[80vh] grid md:grid-cols-2 p-4 md:p-[1.7375rem] gap-6 md:gap-0"
+        [ngStyle]="{
+          backgroundColor: card.bgColor,
+        }"
+        [lazyBackground]="card.bgImage"
+      >
+        <div class="flex items-center md:items-start flex-col justify-center md:pl-[3.75rem]">
+          <p
+            class="text-[4rem] md:text-[10.1625rem] font-extrabold text-white leading-none mb-[3rem] md:mb-[5.6875rem] text-center md:text-left"
+            [innerHTML]="card.title"
+          ></p>
+          <ta-button (click)="card.action?.()"> {{ card.btnText }} </ta-button>
+        </div>
+
+        <div class="flex items-center justify-center w-[80%] mx-auto">
+          <img class="w-full rounded-[2.3563rem]" [src]="card.image" loading="lazy" alt="image" />
+        </div>
+      </div>
+    }
+  </div>
+</section>

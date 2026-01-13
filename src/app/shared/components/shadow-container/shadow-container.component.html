@@ -1,0 +1,20 @@
+<div class="rounded-[1.6687rem] relative">
+  <div
+    class="absolute w-full h-full inset-0"
+    [ngStyle]="{ backgroundColor: color, borderRadius: borderRadius }"
+  ></div>
+  <div
+    class="relative z-10 overflow-hidden bg-white rounded-[1.6687rem] translate-x-[-0.4375rem] translate-y-[-0.4375rem] hover:translate-x-0 hover:translate-y-0 transition-transform duration-300"
+    [ngClass]="{
+      'hover:translate-x-0 hover:translate-y-0': !autoHoverAnimation,
+      auto_hover_animation: autoHoverAnimation
+    }"
+    [ngStyle]="{
+      padding: padding,
+      borderRadius: borderRadius,
+      animationDelay: delay + 's'
+    }"
+  >
+    <ng-content></ng-content>
+  </div>
+</div>

@@ -1,0 +1,40 @@
+.message {
+  padding: 10px 5px;
+}
+
+.type-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.close-icon {
+  margin-left: 15px;
+  transition: all 0.3s ease-in-out;
+  background: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.copy-icon {
+  margin-left: 25px;
+  transition: all 0.3s ease-in-out;
+  background: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.copy-icon:hover,
+.close-icon:hover {
+  opacity: 0.9;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  transform: scale(1.1);
+}
+
+.copy-icon:active,
+.close-icon:active {
+  opacity: 0.75;
+  transform: scale(1);
+}

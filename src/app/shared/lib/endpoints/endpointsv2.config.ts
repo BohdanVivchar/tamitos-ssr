@@ -1,0 +1,105 @@
+const ROOT_EP_V2_STRING = '/api/v2';
+
+export function getEndpointV2Name(endpointPath: string): string {
+  return ROOT_EP_V2_STRING + endpointPath;
+}
+
+export const EP_LIST_V2 = {
+  ASSETS: {
+    ASSETS: '/assets',
+    ASSET: '/assets/{id}',
+    MINT: '/assets/mint',
+  },
+  BATTLEPASS: {
+    BOXES: '/drops/battle-pass',
+    BUY: '/drops/battle-pass/buy',
+    BUY_METAMASK: '/drops/battle-pass/metamask-buy',
+    SWAP: '/drops/battle-pass/swap',
+  },
+  GAMING_INVENTORY: {
+    INDEX: '/gaming/{id}/inventory',
+    ASSETS: '/gaming/{id}/inventory/assets',
+  },
+  GAMING_OVERVIEW: {
+    INDEX: '/gaming/{id}',
+    TASKS: '/gaming/{id}/tasks',
+    TASK_CLAIM: '/gaming/{id}/tasks/{task_id}/claim',
+    LEADERBOARD: '/leaderboard/power',
+    GAME_ITEMS: '/gaming/{id}/game-items',
+    GAME_ITEM: '/gaming/game-items/{id}',
+    GAME_ITEMS_GENERAL: '/gaming/game-items',
+  },
+  DIAMOND_POINTS: {
+    WIDGET: '/diamond-points/widget',
+    REWARD_FOR_ACTION: '/diamond-points/reward-for-action',
+  },
+  ENUMS: {
+    SUPPORTED_CURRENCIES: '/enums/supported-currencies',
+    SUPPORTED_CONTRACTS: '/enums/supported-contracts',
+    SUPPORTED_CHAINS: '/enums/supported-contracts',
+  },
+  PROFILE: {
+    BALANCES: '/profile/balances',
+    BALANCES_CUSTODY: '/profile/balances/custody',
+    BALANCES_SEQ: '/profile/balances/sequence',
+    USER_STATUS: '/profile/user-status',
+    CLAIM_AFFILIATE: '/profile/affiliate/claim',
+    TOKEN_BRIDGE: '/profile/token-bridge',
+    TOKEN_BRIDGE_FEE: '/profile/token-bridge/fee',
+    WEB3_WALLETS: '/profile/web3-wallets',
+    WEB3_WALLET: '/profile/web3-wallets/{web3_wallet}',
+    WEB3_WALELT_BALANCES: '/profile/web3-wallets/{web3_wallet}/balances',
+    WEB3_WALLET_SETNAME: '/profile/web3-wallets/{web3_wallet}/set-name',
+    WEB3_WALLET_SETPRIMARY: '/profile/web3-wallets/{web3_wallet}/set-primary',
+    CHECK_WALLET_CONNECTED: '/profile/web3-wallets/check-connected',
+    WITHDRAWAL_ASSETS: '/profile/withdraw/assets',
+    WITHDRAW_CONFIRM: '/profile/withdraw/confirm',
+    WITHDRAW_FUNDS: '/profile/withdraw/funds',
+    WITHDRAW_RESEND: '/profile/withdraw/resend-confirmation-code',
+  },
+  DROPS: {
+    LOOT_BOX: '/drops/loot-box',
+    LOOT_BOX_OPEN: '/drops/loot-box/open',
+    LOOT_BOX_BUY: '/drops/loot-box/buy',
+    LOOT_BOX_WEB3_OPEN: '/drops/loot-box/metamask-open',
+    CRAFTING: '/drops/crafting',
+    CRAFTING_ROLL: '/drops/crafting/craft',
+    CRAFTING_ROLL_WEB3: '/drops/crafting/metamask-craft',
+    REWARDS: '/drops/{drop}/rewards',
+    STATUS_HOLDER: '/drops/cz_free_skins_1',
+    MINT: '/drops/cz_free_skins_1/mint',
+  },
+  SPINNER: {
+    MEGA_SPIN: '/spinner',
+    BUY_SPIN_CUSTODY: '/spinner/spins/buy',
+    BUY_SPIN_WEB3: '/spinner/spins/buy-metamask',
+    USE_SPIN: '/spinner/use',
+    SPIN_HISTORY: '/spinner/history',
+    SPIN_REWARDS: '/spinner/rewards',
+    CLAIM: '/spinner/claim-free',
+    BURNED: '/spinner/burned-qorpo-balance',
+    REWARD_FILTERS: '/drop/reward-filters',
+    REWARDS: '/drops/{drop}/rewards',
+  },
+  TAIX_SPINNER: {
+    MEGA_SPIN: '/taix-spinner',
+    BUY_SPIN_CUSTODY: '/taix-spinner/spins/buy',
+    BUY_SPIN_WEB3: '/taix-spinner/spins/buy-metamask',
+    USE_SPIN: '/taix-spinner/use',
+    SPIN_HISTORY: '/taix-spinner/history',
+    SPIN_REWARDS: '/taix-spinner/rewards',
+    CLAIM: '/taix-spinner/claim-free',
+    BURNED: '/taix-spinner/burned-qorpo-balance',
+    REWARD_FILTERS: '/drop/reward-filters',
+    REWARDS: '/drops/{drop}/rewards',
+    BUY_DIAMONDS: '/taix-spinner/spins/buy-diamond-points',
+    MY_SPINS: '/taix-spinner/my-spins',
+  },
+  PUBLIC_BLOCKCHAIN_DATA: {
+    CIRCULATING: '/public-blockchain-data/circulating-supply-qorpo-token',
+    TOTAL: '/public-blockchain-data/total-supply-qorpo-token',
+  },
+  WALLET_CHECKER: {
+    CHECKER: '/wallet-checker',
+  },
+};

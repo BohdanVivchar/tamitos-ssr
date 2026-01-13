@@ -1,0 +1,14 @@
+<div class="pt-[var(--header-height)] min-h-screen pb-[6rem] relative">
+  <div class="relative">
+    <button
+      (click)="goBack()"
+      class="absolute top-[2rem] left-[2rem] z-10 bg-[rgba(62,53,88,0.8)] hover:bg-[rgba(62,53,88,0.95)] text-white px-[2rem] py-[1rem] rounded-[1rem] font-bold text-[1.5rem] transition-colors"
+    >
+      ← Back
+    </button>
+    <iframe
+      [src]="gameUrl"
+      class="w-full h-[calc(100vh-var(--header-height))] border-0"
+    ></iframe>
+  </div>
+</div>

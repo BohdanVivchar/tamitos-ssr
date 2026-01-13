@@ -1,0 +1,7 @@
+@import 'mixins';
+
+.mobile_bg_position {
+  @include mobile {
+    background-position: center 3rem;
+  }
+}

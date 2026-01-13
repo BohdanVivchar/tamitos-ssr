@@ -1,0 +1,38 @@
+<section
+  class="rounded-[1.25rem] md:rounded-[7.5rem] bg-[#4DABF7] bg-[url('/assets/images/book/qa/bg.png')] bg-center bg-cover bottom-gradient mt-8 md:mt-[8.125rem] md:pt-[12.3125rem] h-screen overflow-hidden flex flex-col p-4"
+>
+  <p
+    class="text-[2.5rem] md:text-[7.2119rem] text-white text-center mx-auto max-w-[58.375rem] font-extrabold"
+  >
+    {{ 'BOOK.QA_TITLE' | translate }}
+  </p>
+
+  <div
+    class="mx-auto max-w-[49.2062rem] pt-[1rem] md:mt-[6.25rem] pb-[12rem] flex flex-col gap-4 md:gap-[2.3125rem] overflow-y-auto w-full [scrollbar-width:none] [::-webkit-scrollbar]:hidden"
+  >
+    @for(question of QUESTIONS; track question) {
+    <div
+      class="rounded-[2.375rem] bg-black p-4 md:px-[1.9187rem] md:py-[1.4375rem] max-w-[36.125rem] w-fit"
+    >
+      <p class="text-white md:text-[1.4375rem] text-center leading-[1.2]">
+        {{ question.question }}
+      </p>
+    </div>
+
+    <div class="flex self-end gap-[0.875rem] items-end">
+      <div
+        class="rounded-[2.375rem] bg-white p-4 md:px-[1.9187rem] md:py-[1.4375rem] max-w-[36.125rem] w-fit"
+      >
+        <p class="text-black md:text-[1.4375rem] text-center leading-[1.2]">
+          {{ question.answer }}
+        </p>
+      </div>
+      <img
+        class="size-[2rem] md:size-[4.375rem] shrink-0"
+        src="/assets/images/book/qa/logo.png"
+        alt=""
+      />
+    </div>
+    }
+  </div>
+</section>

@@ -1,0 +1,19 @@
+.btn_bright {
+  position: relative;
+  z-index: 2;
+  &::after {
+    content: '';
+    width: 100%;
+    height: 35%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: rgba(255, 255, 255, 0.05);
+    z-index: 1;
+  }
+}
+
+.outlined-text {
+  -webkit-text-stroke: 2px white; /* stroke thickness + color */
+  color: transparent;
+}

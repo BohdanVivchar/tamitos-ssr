@@ -1,0 +1,137 @@
+<section
+  class="pt-[calc(var(--header-height)+1rem)] px-4 md:px-[2.75rem] md:flex min-h-screen"
+  #trigger
+>
+  <!-- desktop -->
+  <div
+    class="rounded-[5rem] hidden bg-[url('/assets/images/book/hero/hero-bg.png')] bg-cover bg-center w-full md:flex items-end p-[3.125rem] bottom-shadow overflow-hidden"
+  >
+    <h1
+      class="text-[5rem] text-white font-extrabold leading-[0.8] relative z-[2]"
+    >
+      {{ 'BOOK.HERO_SECTION_TITLE' | translate }}
+    </h1>
+
+    @if(isOpenBookBox()){
+
+    <div
+      class="w-[28.0625rem] shrink-0 rounded-[2.5rem] bg-white p-[2.4rem_2rem] relative z-[2]"
+    >
+      <button
+        class="top-[1.7rem] right-[1.7rem] absolute"
+        (click)="closeBookBox()"
+      >
+        <span class="material-symbols-rounded font-bold text-[1.5rem]">
+          close
+        </span>
+      </button>
+      <div
+        class="flex items-start gap-[2.375rem] px-[calc(2rem-0.9375rem)] pt-[calc(1.5625rem-0.9375rem)]"
+      >
+        <div class="space-y-[0.5625rem] max-w-[17rem]">
+          <p class="font-semibold text-[1.25rem]">
+            {{ 'BOOK.TALE_OF_UNDERSTANDING' | translate }}
+          </p>
+          <p class="font-bold text-[3.5rem]">
+            {{ 'BOOK.BUY_NOW' | translate }}
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="h-[13.8125rem] rounded-[2.25rem] bg-[#B197FC] mt-[0.6rem] p-[0.72rem] bg-[url('/assets/images/book/hero/buy-bg.png')] bg-cover bg-center"
+      >
+        <img
+          class="size-full object-contain object-center"
+          src="/assets/images/home/book-live-image.png"
+          alt=""
+        />
+      </div>
+
+      <div class="flex gap-[1rem] mt-[1.5rem]">
+        <a
+          class="w-full"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://www.pantarhei.sk/618802-tamitos-pribeh-porozumenia-nina-bakalova-rastislav-bakala?_gl=1*131l1t5*_up*MQ..*_ga*MzgyMDk3Mjc0LjE3NjUyMDI0MDc.*_ga_EK2JXMGZQX*czE3NjUyMDI0MDYkbzEkZzAkdDE3NjUyMDI0MDYkajYwJGwwJGgxNzQ3NTY5NjQ2"
+        >
+          <ta-button class="w-full" size="base" color="rainbow"
+            >Panta Rhei</ta-button
+          >
+        </a>
+        <a
+          class="w-full"
+          href="https://www.martinus.sk/3693321-tamitos-pribeh-porozumenia/kniha"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <ta-button class="w-full" size="base" color="rainbow"
+            >Martinus</ta-button
+          >
+        </a>
+      </div>
+    </div>
+
+    }
+  </div>
+
+  <!-- mobile -->
+
+  <div
+    class="md:hidden bg-[url('/assets/images/book/hero/hero-bg.png')] bottom-shadow bg-cover bg-center rounded-[1.8125rem] overflow-hidden h-[37.4375rem] p-4 w-full flex items-center flex-col justify-end"
+  >
+    <p class="text-[2rem] text-center font-extrabold text-white z-10">
+      {{ 'BOOK.HERO_SECTION_TITLE' | translate }}
+    </p>
+  </div>
+
+  <div
+    class="w-full shrink-0 rounded-[2.5rem] bg-white p-4 relative z-[2] mt-8 md:hidden"
+  >
+    <div
+      class="flex items-start gap-[2.375rem] px-[calc(2rem-0.9375rem)] pt-[calc(1.5625rem-0.9375rem)]"
+    >
+      <div class="space-y-[0.5625rem] max-w-[17rem]">
+        <p class="font-semibold text-[1.25rem]">
+          {{ 'BOOK.TALE_OF_UNDERSTANDING' | translate }}
+        </p>
+        <p class="font-bold text-[2rem] md:text-[3.5rem]">
+          {{ 'BOOK.BUY_NOW' | translate }}
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="h-[13.8125rem] rounded-[2.25rem] bg-[#B197FC] mt-[0.6rem] p-[0.72rem] bg-[url('/assets/images/book/hero/buy-bg.png')] bg-cover bg-center"
+    >
+      <img
+        class="size-full object-contain object-center"
+        src="/assets/images/home/book-live-image.png"
+        alt=""
+      />
+    </div>
+
+    <div class="flex flex-col gap-[1rem] mt-[1.5rem]">
+      <a
+        class="w-full"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://www.pantarhei.sk/618802-tamitos-pribeh-porozumenia-nina-bakalova-rastislav-bakala?_gl=1*131l1t5*_up*MQ..*_ga*MzgyMDk3Mjc0LjE3NjUyMDI0MDc.*_ga_EK2JXMGZQX*czE3NjUyMDI0MDYkbzEkZzAkdDE3NjUyMDI0MDYkajYwJGwwJGgxNzQ3NTY5NjQ2"
+      >
+        <ta-button class="w-full" size="base" color="rainbow"
+          >Panta Rhei</ta-button
+        >
+      </a>
+      <a
+        class="w-full"
+        href="https://www.martinus.sk/3693321-tamitos-pribeh-porozumenia/kniha"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <ta-button class="w-full" size="base" color="rainbow"
+          >Martinus</ta-button
+        >
+      </a>
+    </div>
+  </div>
+</section>

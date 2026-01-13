@@ -1,0 +1,22 @@
+input,
+textarea,
+select {
+  width: 100%;
+  background-color: #3e355833;
+  border-radius: 2.0625rem;
+  padding: 2rem 3.25rem;
+  font-size: 2rem;
+  font-weight: 600;
+  outline: none;
+  backdrop-filter: blur(2rem);
+  resize: none;
+  &:focus {
+    outline: none;
+    border: none;
+  }
+  &::placeholder {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #3e3558;
+  }
+}

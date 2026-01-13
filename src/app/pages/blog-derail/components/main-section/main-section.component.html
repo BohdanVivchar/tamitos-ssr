@@ -1,0 +1,42 @@
+@if(blog(); as blog){
+<section class="blog-main-section mb-[2rem] md:mb-[7.5rem]">
+  <div
+    class="px-4 py-6 md:py-[4.0625rem] md:px-[4.0625rem] flex flex-col gap-4 md:gap-[4.3125rem]"
+  >
+    @for(block of blog.content_blocks;track block.key){ @switch (block.layout) {
+    @case('tamitos-text'){
+    <div
+      class="max-w-[68.75rem] mx-auto"
+      [innerHTML]="block.attributes.text"
+    ></div>
+    } @case('tamitos-image'){ @if(block.attributes.image?.url; as url){
+    <div class="w-full aspect-[1786/1190] md:rounded-[5rem] overflow-hidden">
+      <img
+        class="w-full h-full object-center object-cover"
+        [src]="url || ''"
+        alt=""
+      />
+    </div>
+    } } @case('qorpo-world-blogs'){ @if(block.attributes.title){
+    <div class="max-w-[68.75rem] mx-auto w-full">
+      <p class="!text-[2rem] font-bold">
+        {{ block.attributes.title }}
+      </p>
+    </div>
+    } @if(block.attributes.image){
+    <div class="w-full shrink-0 md:rounded-[5rem] overflow-hidden">
+      <img
+        class="w-full h-full object-center object-cover"
+        [src]="block.attributes.image.url || ''"
+        alt=""
+      />
+    </div>
+    } @if(block.attributes.text){
+    <div
+      class="max-w-[68.75rem] mx-auto"
+      [innerHTML]="block.attributes.text"
+    ></div>
+    } } } }
+  </div>
+</section>
+}

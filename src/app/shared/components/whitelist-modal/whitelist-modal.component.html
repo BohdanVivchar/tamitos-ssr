@@ -1,0 +1,158 @@
+<div class="w-full h-full px-[6.25rem]">
+  <div
+    class="rounded-[6.6875rem] bg-white bg-[url('/assets/images/hero/hero-bg.png')] bg-center bg-cover p-[4.875rem] relative"
+  >
+    <button class="absolute top-[3rem] right-[7rem]" (click)="closeModal()">
+      <span class="material-symbols-rounded absolute text-black text-[5rem]">
+        close
+      </span>
+    </button>
+
+    <img
+      class="w-[81.125rem] mx-auto"
+      src="/assets/images/whitelist-page/join-whitelist-section/title.png"
+      alt=""
+    />
+
+    <form
+      [formGroup]="profileForm"
+      class="grid grid-cols-2 gap-[1.25rem]"
+      (ngSubmit)="handleSubmit()"
+    >
+      <div class="flex flex-col gap-[1.5625rem]">
+        <!-- Name -->
+        <input type="text" placeholder="Name" formControlName="name" class="" />
+
+        <!-- Message -->
+        <textarea
+          placeholder="Tell us who you are and why you’re meant to be part of our cozy little world."
+          rows="2"
+          formControlName="message"
+          class=""
+        ></textarea>
+
+        <!-- Country -->
+        <div class="relative" [formGroup]="profileForm">
+          <!-- Trigger -->
+          <div
+            (click)="toggleDropdown()"
+            class="w-full bg-[#3e355833] rounded-[2.0625rem] px-[3.25rem] py-[2.75rem] text-2xl font-semibold cursor-pointer flex justify-between items-center text-[#3E3558]"
+          >
+            <span>
+              <span class="text-[2rem] font-semibold">{{
+                selectedCountryName
+              }}</span>
+            </span>
+            <svg
+              class="w-16 h-16 transform transition-transform"
+              [class.rotate-180]="dropdownOpen"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="4"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </div>
+
+          <!-- Dropdown list -->
+          <div
+            *ngIf="dropdownOpen"
+            class="absolute z-10 bottom-full translate-y-[-1rem] w-full bg-white rounded-[1.5rem] shadow-lg max-h-60 overflow-y-auto"
+          >
+            <div
+              *ngFor="let country of countries"
+              (click)="selectCountry(country.code)"
+              class="px-6 py-4 text-lg cursor-pointer hover:bg-blue-100"
+            >
+              {{ country.name }}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-[1.5625rem]">
+        <!-- X Account Handle -->
+        <input
+          type="text"
+          placeholder="X (Twitter) Handle"
+          formControlName="xAccount"
+          class=""
+        />
+
+        <!-- tamitos selector -->
+        <div class="relative" [formGroup]="profileForm">
+          <!-- Trigger -->
+          <div
+            (click)="toggleTamitosDropdown()"
+            class="w-full bg-[#3e355833] rounded-[2.0625rem] p-[0.8125rem] text-[2rem] font-semibold cursor-pointer flex justify-between items-center h-[10rem] text-[#3E3558]"
+          >
+            @if(selectedTamitosName){
+            <div class="h-full flex items-center gap-4">
+              <div
+                class="bg-[#9CC771] rounded-[1.5rem] p-[0.2rem] shrink-0 h-full aspect-square"
+              >
+                <img
+                  class="w-full h-full object-contain object-center"
+                  [src]="selectedTamitosImage"
+                  alt=""
+                />
+              </div>
+              <div>
+                <p>Select favourite Tamito</p>
+                <span class="text-[3rem] font-extrabold">{{
+                  selectedTamitosName
+                }}</span>
+              </div>
+            </div>
+            } @else {
+            <span class="pl-[2.12rem]">Select favourite Tamito</span>
+            }
+            <svg
+              class="w-16 h-16 transform transition-transform"
+              [class.rotate-180]="tamitosDropdownOpen"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="4"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </div>
+
+          <!-- Dropdown list -->
+          <div
+            *ngIf="tamitosDropdownOpen"
+            class="absolute z-10 mt-2 w-full bg-white rounded-[1.5rem] shadow-lg max-h-60 overflow-y-auto"
+          >
+            <div
+              *ngFor="let t of tamitos"
+              (click)="selectTamitos(t.id)"
+              class="px-6 py-4 text-lg cursor-pointer hover:bg-blue-100 flex items-center gap-3"
+            >
+              <img
+                [src]="t.image"
+                [alt]="t.name"
+                class="w-10 h-10 rounded-full"
+              />
+              <span>{{ t.name }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <ta-button class="relative z-[0] mt-auto mb-auto" color="purple">
+          Join the Whitelist
+        </ta-button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,61 @@
+<section
+  class="bg-bottom bg-cover md:rounded-[7.5rem] overflow-hidden p-[2rem] md:p-[7.5rem] relative min-h-fit md:min-h-screen"
+  [lazyBackground]="'/assets/images/cute/bg.png'"
+  #trigger
+>
+  <div
+    class="max-w-[88.5rem] container"
+
+  >
+    @if(translate.activeLang() === 'en'){
+    <p
+      class="text-[2.5rem] md:text-[8.4625rem] font-extrabold uppercase text-gradient bg-clip-text text-transparent"
+    >
+      Cute
+      <span class="font-secondary font-normal capitalize">Chaotic</span>
+      characters, <br />
+      <img
+        class="w-[8.75rem] hidden scale-[1.3] md:inline-block"
+        src="/assets/images/cute/img1.png"
+        alt="image"
+
+      />
+      ADHD-SPEED runners, and sensory-<span class="font-secondary capitalize"
+        >friendly</span
+      >
+      heroes.
+    </p>
+    } @else {
+    <p
+      class="text-[2.5rem] md:text-[8.4625rem] font-extrabold uppercase text-gradient bg-clip-text text-transparent"
+    >
+      Milé
+      <span class="font-secondary font-normal capitalize">chaoticKé</span>
+      postavičky, <br />
+      <img
+        class="w-[8.75rem] hidden scale-[1.3] md:inline-block"
+        src="/assets/images/cute/img1.png"
+        alt="image"
+   
+      />
+      ADHD-rýchli bežci a
+      <span class="font-secondary capitalize">hrdinovia</span>
+      citliví na zmysly.
+    </p>
+    }
+  </div>
+
+  <img
+
+    class="w-[18.3125rem] absolute top-0 right-[13.25rem] hidden md:block"
+    src="/assets/images/cute/img2.png"
+    alt="image"
+  />
+
+  <img
+
+    class="w-full translate-y-[20%] md:translate-y-0 md:w-[42.5625rem] md:absolute bottom-0 right-[13.25rem]"
+    src="/assets/images/cute/img3.png"
+    alt="image"
+  />
+</section>

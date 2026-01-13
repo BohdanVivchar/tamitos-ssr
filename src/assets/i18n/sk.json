@@ -1,0 +1,215 @@
+{
+  "HOME": {
+    "TITLE_1": "Jedineční.",
+    "TITLE_2": " Výnimoční. Silní. Tak ako my",
+    "TITLE_3": "všetci.",
+    "HERO_CARD_1_TITLE": " inšpirované skutočnými príbehmi",
+    "HERO_CARD_2_TITLE": "poháňané fantáziou",
+    "HERO_CARD_3_TITLE": "a inklúziou okorenenou troškou chaosu",
+    "CHARITY_BOX_TITLE": "Celková vyzbieraná suma",
+    "CHARITY": "Charita",
+    "ABOUT_TAMITOS_SECTION_TITLE": "TAMIT0S: Ticho, Ktoré sa stalo symbolom",
+    "ABOUT_TAMITOS": "Príbeh Tamitos",
+    "ABOUT_TAMITOS_TEXT": "TAMITOS sme vytvorili my – mama a otec, ktorí nedokázali stáť bokom, keď naša dcéra Tamia hľadala pochopenie vo svete, ktorý pre ňu často nemal miesto. Je autistická, veľmi citlivá na zvuky a zároveň plná malých aj veľkých zázrakov, ktoré nás každý deň učia pozerať sa na život inak. A pretože sme videli, ako ťažko si hľadá svoj priestor, rozhodli sme sa ho pre ňu vytvoriť – svet, kde je prijatá taká, aká je, a kde jej odlišnosť nie je prekážkou, ale darom.",
+    "REAL_INSPIRATION": "Skutočná inšpirácia",
+    "REAL_INSPIRATION_TEXT": "Keď bolo ťažké vysvetliť, čo cíti, vytvorili sme svet, kde slová nie sú potrebné.",
+    "AWARENESS_TITLE": "Povedomie o autizme",
+    "AWARENESS_TEXT": "Tamitos boli síce vytvorení pre Tamiu, no sú určení pre každé dieťa, ktoré potrebuje cítiť bezpečie, jemnosť a byť videné. Toto nie je len projekt. Toto je odkaz.",
+    "REPRESENTATION_MATTERS": "Byť videní je dôležité",
+    "FEATURES_TITLE": "Vlastnosti",
+    "FEATURE_1_TITLE": "Postavičky so senzorickými črtami",
+    "FEATURE_1_TEXT": "Každý Tamito nesie jedinečné senzorické črty – od radosti z jemných textúr až po citlivosť na zvuky – aby sa deti cítili videné a prijaté také, aké sú",
+    "FEATURE_2_TITLE": "Hravé príbehy o skutočných výzvach",
+    "FEATURE_2_TEXT": "Zábavné, chaotické a dojímavé príbehy, ktoré odrážajú skutočné výzvy, ktorým čelia neurodivergentné deti, podané s humorom, empatiou a bez poučovania.",
+    "FEATURE_3_TITLE": "Vzdelávací obsah zábavnou formou",
+    "FEATURE_3_TEXT": "Učenie, čo nevyzerá ako škola. S memečkami, obrázkami a hravým jazykom otvárame tému neurodiverzity pre všetkých.",
+    "ECOSYSTEM_TITLE": "Tamitos",
+    "ECOSYSTEM_SUBTITLE": "Ekosystém",
+    "COMING_SOON": "Už čoskoro",
+    "JOIN_NOW": "Pripoj sa teraz",
+    "JOIN_NOW2": "Pod do toho!",
+    "JOIN_GIPHY": "Pripoj sa k giphy",
+    "CHECK_MEDIA": "skontroluj médiá",
+    "CHECK_COMMUNITY": "skontroluj komunitu",
+    "JOIN_CHARITY": "Pripoj sa k charite",
+    "DO_GOOD": "Spolu tvoríme dobro",
+    "MEET_TAMITOS_BUTTON": "Spoznaj Tamitos",
+    "JOIN_THE_MOVEMENT": "Staň sa súčasťou príbehu",
+    "GET_NOTIFICATION": "Dostávaj Tamitos notifikácie",
+    "NAME": "Meno",
+    "EMAIL": "Email",
+    "NOTIFY_ME": "Dajte mi vedieť!",
+    "GET_FRIENDLY": "Dostávaj Tamitos",
+    "NOTIFICATION": "notifiKácie",
+    "CHAT_WITH_US": "PoKecaj s nami cez",
+    "AUSTIN_AWARENESS": "p0ved0mie 0 autizme",
+    "PRODUCTS": {
+      "CARD_1_TITLE": "Tamitos <span class=\"font-secondary font-normal\">plyšáci</span>",
+      "CARD_2_TITLE": "Merch <span class=\"font-secondary font-normal\">Ktorý rozumie zmyslom</span>",
+      "CARD_3_TITLE": "<span class=\"font-secondary font-normal\"> ZberateľsKé</span> Kolekcie",
+      "CARD_4_TITLE": "<span class=\"font-secondary font-normal\">Tamitos</span> Book"
+    },
+    "WHAT_WE_CREATE": "Čo tvoríme",
+    "CREATE_LIST": {
+      "01": "Prémiová príbehová hra",
+      "02": "Animovaný seriál",
+      "03": "Detské knihy",
+      "04": "Fyzické hračky a zberateľské predmety",
+      "05": "Vzdelávacie nástroje",
+      "06": "Adaptácia stolovej hry",
+      "07": "Mobilné vedľajšie hry (spin-off)",
+      "08": "Terapeutické sety pre deti",
+      "09": "Tematické kolekcie oblečenia",
+      "10": "Limitované zberateľské edície",
+      "11": "Zážitky v rozšírenej realite (AR)",
+      "12": "Kreatívne licencovanie"
+    }
+  },
+  "TAMITOS": {
+    "SUB_TITLE": "Tamitos hľadajú nových kamarátov…",
+    "TITLE": "Spoznaj",
+    "REPRESENTS": "Predstavuje",
+    "SPECIAL_ABILITY": "Špeciálne schopnosti",
+
+    "LONELINESS": "Žiaľko",
+    "LONELINESS_DESCRIPTION": "Aj vo svete plnom zvukov sa občas ocitá v tichu. Je to tichá duša, ukrytá za jemným úsmevom. Hoci veľa nehovorí, každý jeho krok nesie príbeh o čakaní – čakaní na to, aby bol skutočne videný.",
+    "LONELINESS_REPRESENTS": "Osamelých ľudí",
+    "LONELINESS_SPECIAL_ABILITY": "Sila tichého puta",
+
+    "NOISE": "Hlučik",
+    "NOISE_DESCRIPTION": "Pre Tamita môžu byť zvuky väčšie než samotný život. To, čo iní vnímajú len ako bežný hluk v pozadí – prechádzajúci kamión, tikot hodín či priveľa hlasov naraz – sa preňho môže stať ohromujúcim. Niekedy je obyčajný svet jednoducho priveľmi hlučný. Vtedy sa Tamito uchýli do svojho bezpečného priestoru, kde nachádza ticho, ktoré mu pomáha znova sa nadýchnuť. V tom tichu môže načerpať silu, usporiadať si myšlienky a cítiť sa v bezpečí",
+    "NOISE_REPRESENTS": "Prestimulovanie",
+    "NOISE_SPECIAL_ABILITY": "Sila štítu ticha",
+
+    "TALENTED": "Sikulko",
+    "TALENTED_DESCRIPTION": "Tamito nosí dar hlboko v sebe — niečo jedinečné, niečo výnimočné. Niekedy nie je ľahké to slovami vysvetliť a nie každý to hneď vidí. Ale jeho talent tam je, ticho rastie a čaká na správny moment, aby zažiaril. Keď ten moment príde, svet pochopí, aký výnimočný naozaj je. Tamito Talentovaný nám pripomína, že genialita nie vždy kričí — niekedy šepká, kým nie je pripravená ohromiť.",
+    "TALENTED_REPRESENTS": "Skrytý talent",
+    "TALENTED_SPECIAL_ABILITY": "Sila skrytého iskrenia",
+
+    "APATHY": "Flegmoš",
+    "APATHY_DESCRIPTION": "Tamito Flegmoš žije vo svojej tichej bubline, kde vonkajší svet pôsobí vzdialene. Jeho tvár sa len zriedka mení – žiadne veľké úsmevy, žiadne slzy – iba pokojná nehybnosť, ktorú si ľudia niekedy mýlia s ľahostajnosťou. No vo vnútri tej bubliny je celý vesmír, ktorý môže vidieť iba on. Kráča svojimi dňami jemne, bez zhonu, necháva svet plynúť okolo seba ako oblaky na oblohe. Hlasné hlasy, jasné svetlá či priveľa pocitov naraz ho dokážu zatlačiť ešte hlbšie, tam, kde je bezpečne a ticho. A raz, keď bude pripravený, možno ťa do tej bubliny pozve.",
+    "APATHY_REPRESENTS": "Emotional Distance",
+    "APATHY_SPECIAL_ABILITY": "Sila pokojnej bubliny",
+
+    "SLEEPLESS": "Spachtoš",
+    "SLEEPLESS_DESCRIPTION": "Keď sa svet ponára do snov, Tamito Sleepless je stále bdelý. Počúva šum noci, tikot hodín a tiché zašuchotanie prikrývok – jeho myseľ je plná farieb, nápadov a drobných dobrodružstiev, ktoré čakajú na objavenie. Kým ostatní spia, on stavia neviditeľné zámky, plánuje nové cesty pre Tamitos a spriatelí sa s hviezdami. A ráno je jeho srdce unavené, no plné – pretože každá prebdená noc v sebe nesie svoj vlastný druh kúzla",
+    "SLEEPLESS_REPRESENTS": "Porucha spánku",
+    "SLEEPLESS_SPECIAL_ABILITY": "Sila hviezdnych snov",
+
+    "OVERWHELM": "Hnevko",
+    "OVERWHELM_DESCRIPTION": "Niekedy na Tamita doľahne celý svet naraz – zvuky sú priveľmi hlasné, svetlá príliš ostré a pohyby príliš rýchle. Akoby sa všetky pocity a myšlienky zbehli dokopy a zamotali sa do búrky, ktorú nedokáže rozpliesť. Vtedy prichádza meltdown – nie zo zlosti, ale preto, že je toho priveľa, všetkého naraz. V takých chvíľach Tamito potrebuje nájsť svoje bezpečné miesto – tichý kútik, jemnú textúru alebo rytmus niečoho známeho. A postupne sa búrka v ňom utíši a on sa znovu môže voľne nadýchnuť.",
+    "OVERWHELM_REPRESENTS": "Preťaženie",
+    "OVERWHELM_SPECIAL_ABILITY": "Sila uvoľnenia búrky",
+
+    "SENSORI": "Hmatko",
+    "SENSORI_DESCRIPTION": "Tamito Hmatko vníma svet v najvyššom rozlíšení. Každá farba je žiarivejšia, každý zvuk ostrejší, každá textúra živšia. Všíma si detaily, ktoré iní prehliadajú – záblesk svetla na vode, jemnosť látky či ten najtichší závan vo vzduchu. Tento dar robí svet magickým, ale zároveň únavným. Príliš veľa vnemov naraz ho môže zahltiť, a tak si Tamito musí hľadať rovnováhu – kedy sa svetu otvoriť naplno a kedy sa vrátiť do pokoja.",
+    "SENSORI_REPRESENTS": "Hypersenzitivitu",
+    "SENSORI_SPECIAL_ABILITY": "Sila hyperzmyslov",
+
+    "FOCUS": "Zvedko",
+    "FOCUS_DESCRIPTION": "Tamito Zvedko často stráca pozornosť, keď s ním ľudia hovoria — nie preto, že by ho to nezaujímalo, ale preto, že slová mu pripadajú ako niečo, čo okolo neho len prelietava, ťažko zachytiteľné. Hluk sveta ho ťahá na všetky strany, no keď ho niečo naozaj zaujme, zvyšok sveta prestane existovať. Dokáže hodiny sledovať vzor na liste alebo to, ako sa svetlo láme v bubline. Jeho darom je nachádzať mágiu v tom, čo ostatní prehliadajú.",
+    "FOCUS_REPRESENTS": "Hyperfocus",
+    "FOCUS_SPECIAL_ABILITY": "Sila zastavenia času",
+
+    "ADHD": "Šprintér",
+    "ADHD_DESCRIPTION": "Tamito Šprintér je ako nekonečná iskra – stále v pohybe, navonok aj vo vnútri. Beží, skáče, skúša desať vecí naraz alebo len sedí potichu, kým jeho myseľ vybuchuje ohňostrojom myšlienok. Svet sa mu často zdá ako vír, ktorý ho ťahá na všetky strany, no zároveň ho napĺňa energiou a nápadmi. Rýchlo preskakuje medzi rozptýleniami alebo sa ponorí tak hlboko do mnohých vecí, že čas jednoducho zmizne. Je to neustály pohyb – občas chaotický, ale väčšinou magický.",
+    "ADHD_REPRESENTS": "ADHD",
+    "ADHD_SPECIAL_ABILITY": " Sila výbuchu iskier",
+
+    "EMPATHY_MAP": "Mapa empatie",
+    "MAP_TITLE": "Tamitos rodina po celom svete",
+
+    "COUNTRIES": "Krajiny",
+    "COUNTRIES_DESC": "sú súčasťou rodiny Tamitos",
+
+    "HOLDERS": "Majitelia",
+    "HOLDERS_DESC": "Kreatívne duše reprezentujúce ducha Tamitos",
+
+    "DIGITAL_WALLETS": "Digitálne peňaženKy",
+    "DIGITAL_WALLETS_DESC": "Spojené s Tamitos svetom",
+
+    "HOW_TO_GROW_TAMITO": "Ako si vypestovať svojho Tamita",
+
+    "PLANT_YOUR_UNIQUE_STORY": "Zasaď svoj jedinečný príbeh",
+    "PLANT_YOUR_UNIQUE_STORY_DESC": "Povedz nám, kto si, zdieľaj svoj X profil a prezraď, prečo by si chcel patriť do našej záhrady. Sme tu a počúvame.",
+
+    "GET_PICKED_BY_COMMUNITY": "Nechaj sa vybrať komunitou",
+    "GET_PICKED_BY_COMMUNITY_DESC": "Keď tvoj príspevok rozkvitne, budeš môcť mintnuť svojho vlastného Tamita. Mágia je tu!",
+
+    "MINT_FOR_YOU_A_GIFT": "Mintni si darček, čo žiari",
+    "MINT_FOR_YOU_A_GIFT_DESC": "Maj svojho Tamita pri sebe, alebo ho pošli do nadácie ako dar. Tieto špeciálne NFT budú uložené v bezpečí a neskôr podporia komunitu  ale len vtedy, keď príde ten správny čas."
+  },
+  "BOOK": {
+    "HERO_SECTION_TITLE": "Príbeh inšpirovaný skutočnými udalosťami o sesterskom pute, autizme a magickej premene",
+    "TALE_OF_UNDERSTANDING": "Príbeh porozumenia",
+    "BUY_NOW": "Zarezervujte si svoju knihu už teraz!",
+    "THE_CORE": "Srdce",
+    "STORY": "príbehu",
+    "CORE_STORY_TEXT": "Ela sa často cíti opustená, keď Lumi reaguje inak na zvuky, dotyky či ruch davov. Pre Lumi je totiž svet niekedy priveľmi hlasný a chaotický až tak, že sa v ňom stratí pod tiažou všetkých vnemov. Jedného dňa ich však pohltí magická udalosť a prenesie do Lumiinho sveta do čarovného miesta, kde všetko ožíva podľa pocitov. Tam spolu sestry objavujú cestu, ktorá ich vedie k pochopeniu, prijatiu a sile empatie.",
+    "MAIN_CHARACTERS": "Hlavné postavy",
+    "CREATIVE": "Kreatívna",
+    "CURIOUS": "Zvedavá",
+    "ELA_DESC": "Je plná energie a života. Miluje celým srdcom, je starostlivá a chráni tých, ktorých má rada, a svoje myšlienky hovorí bez obáv. Je ako iskra odvahy, ktorá dokáže rozžiariť aj tie najtemnejšie chvíle.",
+    "LUMI_DESC": "Je nespútaná a zároveň nežná. Srdce má dokorán, nespútané pravidlami. Krehká aj odvážna, nádherne iná.",
+    "WILD": "Nespútaná",
+    "UNIQUE": "Výnimočná",
+    "HOW_WE_MADE_THE_BOOK": "Ako vznikala kniha",
+    "ILLUSTRATIONS": "Ilustrácie",
+    "QA_TITLE": "Najčastejšie otázky",
+    "QA_1_QUESTION": "Prečo Príbeh porozumenia?",
+    "QA_1_ANSWER": "Táto značka je o empatii, uvedomení a spojení. Budujeme svet, ktorý pomáha ľuďom porozumieť autizmu cez rôzne pohľady – knihy, hry a príbehy. Každá časť sa dotýka skutočných výziev, ktorým čelia deti s autizmom, a všetko, čo robíme, bude prekladané do viacerých jazykov, aby sme oslovili rodiny na celom svete.",
+    "QA_2_QUESTION": "Je to založené na skutočnom príbehu?",
+    "QA_2_ANSWER": "Áno. Toto nie je vymyslený príbeh. Toto je náš život. Sme rodičia dvoch dcér – jednej neurotypickej a jednej autistickej s ADHD – a túto realitu žijeme každý jeden deň. Nesnažíme sa pôsobiť ako odborníci na autizmus. Sme len dvaja rodičia, ktorí robia všetko, čo je v ich silách, a delia sa o svoju cestu, aby pomohli ostatným porozumieť.",
+    "QA_3_QUESTION": "Čo vyjde skôr – kniha alebo hra?",
+    "QA_3_ANSWER": "Najskôr príde kniha. Vyjde v slovenčine a češtine a následne ju preložíme do angličtiny a ďalších svetových jazykov. Pripravujeme aj audioknihu – pre rodiny, ktoré uprednostňujú počúvanie alebo si ju chcú vychutnať spoločne.",
+    "QA_4_QUESTION": "Pre koho je táto kniha určená?",
+    "QA_4_ANSWER": "Pracujeme na kooperačnej dobrodružnej hre, ktorú môžu rodičia hrať spolu s deťmi. Nie je to len hra – je to spoločný zážitok, ktorý spája. Predstavte si rozprávanie príbehov, tímovú spoluprácu a okamihy, ktoré budujú empatiu  a to všetko hravou a zábavnou formou.",
+    "TALE_OF": "Príbeh",
+    "UNDERSTANDING": "Porozumenia"
+  },
+  "MEDIA": {
+    "MEDIA": "Médiá",
+    "GIFS": "Gifká",
+    "MEMES": "Memečká",
+    "DOWNLOADS": "Na stiahnutie",
+    "GIFS_SECTION_DESC": "Môžeš ich použiť na akejkoľvek platforme s ktorýmikoľvek z týchto hashtagov:",
+    "GIFS_TITLE": "GifKá",
+    "DOWNLOAD": "Download",
+    "COPY": "Copy"
+  },
+  "TOKEN": {
+    "TOKEN_TITLE": "Palivo pre zábavu, starostlivosť a komunitu",
+    "TOKEN_SUBTITLE": "Náš token nie je len o číslach – je to cesta, ako podporiť povedomie o autizme, stať sa súčasťou našej rodiny a objaviť kúzlo Tamitos.",
+    "WHAT_IS_TAMI": "Čo je",
+    "WHAT_IS_TAMI_DESC": "Tamitos Token ($TAMI) je srdcom nášho ekosystému. Umožňuje ti zapojiť sa do rozhodnutí komunity, odomknúť špeciálne odmeny a rásť spolu s nami.",
+    "TOKEN_UTILITIES": "Využitie Tami Tokenu",
+    "GOVERNANCE": "Riadenie",
+    "GOVERNANCE_DESC": "Hlasuj za budúcnosť Tamitos.",
+    "REWARDS": "Odmeny",
+    "REWARDS_DESC": "Zastakuj svoje $TAMI a získaj výhody.",
+    "ACCESS": "Prístup",
+    "ACCESS_DESC": "Odomkni exkluzívne dropy, podujatia a merch.",
+    "IMPACT": "Dopad",
+    "IMPACT_DESC": "Časť z každého tokenu podporuje iniciatívy priateľské k ľuďom s autizmom."
+  },
+  "CHARITY": {
+    "STAT_1_TITLE": "1 z 36 detí",
+    "STAT_1_DESC": "Diagnostikovaných s poruchou autistického spektra (ASD)",
+
+    "STAT_2_TITLE": "6,1 milióna detí",
+    "STAT_2_DESC": "V USA bolo diagnostikovaných s ADHD",
+
+    "STAT_3_TITLE": "1 z 5 detí",
+    "STAT_3_DESC": "Každoročne čelí poruche duševného zdravia",
+
+    "STAT_4_TITLE": "75% učiteľov",
+    "STAT_4_DESC": "Hláste spravovanie študentov s behaviorálnymi výzvami",
+
+    "STAT_5_TITLE": "53% opatrovateľov",
+    "STAT_5_DESC": "Povedzme, že hlavný prúd zábavy neodráža ich potreby"
+  },
+  "NAVIGATION": {
+    "HOME": "Domov",
+    "NFT_COLLECTION": "Odznaky"
+  }
+}

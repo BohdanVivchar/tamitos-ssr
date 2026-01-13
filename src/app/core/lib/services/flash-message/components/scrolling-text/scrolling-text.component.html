@@ -1,0 +1,9 @@
+<div class="scrolling-text-container">
+  <div
+    class="text_container"
+    #textContent
+    [ngClass]="{ full_width: isScrolling() }"
+  >
+    <ng-content></ng-content>
+  </div>
+</div>

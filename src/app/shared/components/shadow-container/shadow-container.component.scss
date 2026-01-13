@@ -1,0 +1,17 @@
+.auto_hover_animation {
+  animation: auto-hover-translate 3s infinite;
+}
+
+@keyframes auto-hover-translate {
+  0%,
+  33.33% {
+    transform: translateX(-0.4375rem) translateY(-0.4375rem);
+  }
+  50% {
+    transform: translateX(0) translateY(0);
+  }
+  83.33%,
+  100% {
+    transform: translateX(-0.4375rem) translateY(-0.4375rem);
+  }
+}

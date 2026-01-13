@@ -1,0 +1,110 @@
+<section
+  class="grid grid-cols-1 md:grid-cols-2 md:min-h-[100vh] gap-4 md:gap-0 pb-[2rem] md:pb-[7.5rem]"
+  #trigger
+>
+  <div
+    class="md:rounded-[2.5rem] p-8 bg-white bg-cover bg-center flex flex-col items-center justify-center"
+    [lazyBackground]="'/assets/images/join/bg1.png'"
+  >
+    @if(translate.activeLang() === 'en') {
+    <p
+      class="text-[#3E3558] text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">J0in</span> the <br />
+      giphy
+    </p>
+
+    <a href="https://giphy.com/tamitos" target="_blank"
+      ><ta-button>Join now! </ta-button></a
+    >
+    } @else {
+    <p
+      class="text-[#3E3558] text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">0bjav </span><br />
+      Giphy
+    </p>
+
+    <a href="https://giphy.com/tamitos" target="_blank"
+      ><ta-button>Poď do toho! </ta-button></a
+    >
+    }
+  </div>
+
+  <div
+    class="md:rounded-[2.5rem] p-8 bg-[#4DABF7] bg-cover bg-center flex flex-col items-center justify-center"
+    [lazyBackground]="'/assets/images/join/bg2.png'"
+  >
+    @if(translate.activeLang() === 'en') {
+    <p
+      class="text-white text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">check</span> the <br />
+      media
+    </p>
+
+    <a routerLink="/media"><ta-button>Join now! </ta-button></a>
+    } @else {
+    <p
+      class="text-white text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">PresKúmaj</span> <br />
+      médiá
+    </p>
+
+    <a routerLink="/media"><ta-button>Poď do toho! </ta-button></a>
+    }
+  </div>
+
+  <div
+    class="md:rounded-[2.5rem] p-8 bg-[#4DABF7] bg-cover bg-center flex flex-col items-center justify-center"
+    [lazyBackground]="'/assets/images/join/bg3.png'"
+  >
+    @if(translate.activeLang() === 'en') {
+    <p
+      class="text-white text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">check</span> the <br />
+      community
+    </p>
+
+    <a href="https://linktr.ee/TAMITOS" target="_blank"
+      ><ta-button>Join now! </ta-button></a
+    >} @else {
+    <p
+      class="text-white text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">Pridaj sa d0</span> <br />
+      komunitu
+    </p>
+
+    <a href="https://linktr.ee/TAMITOS" target="_blank"
+      ><ta-button> Poď do toho! </ta-button></a
+    >
+    }
+  </div>
+  <div
+    class="md:rounded-[2.5rem] p-8 bg-[#4DABF7] bg-cover bg-center flex flex-col items-center justify-center"
+    [lazyBackground]="'/assets/images/join/bg4.png'"
+  >
+    @if(translate.activeLang() === 'en') {
+    <p
+      class="text-[#3E3558] text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal">J0in</span> the <br />
+      Charity
+    </p>
+
+    <a routerLink="/charity"><ta-button>Join now! </ta-button></a>
+    } @else {
+    <p
+      class="text-[#3E3558] text-[2rem] md:text-[4.6563rem] uppercase font-extrabold text-center mb-[3.5rem]"
+    >
+      <span class="font-secondary font-normal"> Staň sa </span><br />
+      súčasťou charity
+    </p>
+
+    <a routerLink="/charity"><ta-button>Poď do toho!</ta-button></a>
+    }
+  </div>
+</section>
